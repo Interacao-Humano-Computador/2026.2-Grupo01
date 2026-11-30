@@ -39,9 +39,9 @@ O ciclo de vida é detalhado no documento [ciclo_de_vida.md](./planejamento/cicl
 
 ### Etapa 1
 
-| Item                               |                          Lucas Sales                           | Aluno 02 | Aluno 03 |
+| Item                               |                          Lucas Sales                           | Evellyn Rocha | Aluno 03 |
 | ---------------------------------- | :------------------------------------------------------------: | :------: | :------: |
-| **Funcionalidade**                 | Mensagem de voz, com transcrição e opção de visualização única |          |          |
+| **Funcionalidade**                 | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares          |          |
 | Sites avaliados                    |                                                                |          |          |
 | Processo de design                 |                                                                |          |          |
 | **Total de documentos criados:**   |                                                                |          |          |
@@ -49,99 +49,100 @@ O ciclo de vida é detalhado no documento [ciclo_de_vida.md](./planejamento/cicl
 
 ### Etapa 2
 
-| Item                                      |                          Lucas Sales                           | Aluno 02 | Aluno 03 |
-| ----------------------------------------- | :------------------------------------------------------------: | :------: | :------: |
-| **Funcionalidade**                        | Mensagem de voz, com transcrição e opção de visualização única |          |          |
-| Atas e apresentações (artefatos)          |                                                                |          |          |
-| Aspectos Éticos                           |                                                                |          |          |
-| Análise de Tarefas - GOMS                 |                                                                |          |          |
-| Análise de Tarefas - HTA                  |                                                                |          |          |
-| Perfil de Usuário                         |                                                                |          |          |
-| Perfil de Usuário - Técnica de Elicitação |                                                                |          |          |
-| Cenários                                  |                                                                |          |          |
-| Personas                                  |                                                                |          |          |
-| Verificação do grupo                      |                                                                |          |          |
-| Verificação do grupo + 1                  |                                                                |          |          |
-| **Total de documentos elaborados:**       |                                                                |          |          |
+| Item | Lucas Sales | Evellyn Rocha | Aluno 03 |
+| --- | :---: | :---: | :---: |
+| **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | |
+| Atas e apresentações (artefatos) | | | |
+| Aspectos Éticos | | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Perfil_Usuario_evellyn.md) | |
+| Análise de Tarefas - GOMS | | | |
+| Análise de Tarefas - CTT | | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/ctt_evellyn.md) | |
+| Análise de Tarefas - HTA | | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/hta_evellyn.md) | |
+| Perfil de Usuário | | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Perfil_Usuario_evellyn.md) | |
+| Perfil de Usuário - Técnica de Elicitação | | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Coleta_evellyn.md) | |
+| Cenários | | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Cenários_evellyn.md) | |
+| Personas | | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Personas_evellyn.md) | |
+| Verificação do grupo | | | |
+| Verificação do grupo + 1 | | | |
+| **Total de documentos elaborados:** | | **6 (parcial)** | |
 
 ### Etapa 3
 
-| Item                                              |                          Lucas Sales                           | Aluno 02 | Aluno 03 |
-| ------------------------------------------------- | :------------------------------------------------------------: | :------: | :------: |
-| **Funcionalidade**                                | Mensagem de voz, com transcrição e opção de visualização única |          |          |
-| Atas e apresentações (artefatos)                  |                                                                |          |          |
-| Características da Plataforma                     |                                                                |          |          |
-| Princípios Gerais do Projeto                      |                                                                |          |          |
-| Guia de Estilo                                    |                                                                |          |          |
-| Metas de Usabilidade                              |                                                                |          |          |
-| Verificação do grupo                              |                                                                |          |          |
-| Verificação do grupo + 1                          |                                                                |          |          |
-| **Total de Participação nos documentos criados:** |                                                                |          |          |
-| **Total de documentos elaborados:**               |                                                                |          |          |
+| Item | Lucas Sales | Evellyn Rocha | Aluno 03 |
+| --- | :---: | :---: | :---: |
+| **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | |
+| Atas e apresentações (artefatos) | | | |
+| Características da Plataforma | | | |
+| Princípios Gerais do Projeto | | [1](./analise_de_requisitos/principios_gerais.md) | |
+| Guia de Estilo | | | |
+| Metas de Usabilidade | | [2 revisões](./analise_de_requisitos/metas_usabilidade.md) | |
+| Verificação do grupo | | | |
+| Verificação do grupo + 1 | | | |
+| **Total de Participação nos documentos criados:** | | | |
+| **Total de documentos elaborados:** | | | |
 
 ### Etapa 4
 
-| Item                                                      |                          Lucas Sales                           | Aluno 02 | Aluno 03 |
-| --------------------------------------------------------- | :------------------------------------------------------------: | :------: | :------: |
-| **Funcionalidade**                                        | Mensagem de voz, com transcrição e opção de visualização única |          |          |
-| Planejamento da avaliação do Storyboard                   |                                                                |          |          |
-| Planejamento Resultado da avaliação do Storyboard         |                                                                |          |          |
-| Storyboards                                               |                                                                |          |          |
-| Planejamento da avaliação da análise de tarefas           |                                                                |          |          |
-| HTA                                                       |                                                                |          |          |
-| Verificação do grupo (inclui planejamento da verificação) |                                                                |          |          |
-| Verificação do grupo + 1                                  |                                                                |          |          |
-| **Total de documentos criados:**                          |                                                                |          |          |
-| **Total de documentos revisados:**                        |                                                                |          |          |
+| Item | Lucas Sales | Evellyn Rocha | Aluno 03 |
+| --- | :---: | :---: | :---: |
+| **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | |
+| Planejamento da avaliação do Storyboard | | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaostory_eve.md) | |
+| Planejamento Resultado da avaliação do Storyboard | | | |
+| Storyboards | | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultado_story_eve.md) | |
+| Planejamento da avaliação da análise de tarefas | | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaohta_eve.md) | |
+| HTA | | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/hta_evellyn.md) | |
+| Verificação do grupo (inclui planejamento da verificação) | | | |
+| Verificação do grupo + 1 | | | |
+| **Total de documentos criados:** | | | |
+| **Total de documentos revisados:** | | | |
 
 ### Etapa 5
 
-| Item                                                      |                          Lucas Sales                           | Aluno 02 | Aluno 03 |
-| --------------------------------------------------------- | :------------------------------------------------------------: | :------: | :------: |
-| **Funcionalidade**                                        | Mensagem de voz, com transcrição e opção de visualização única |          |          |
-| Execução da Avaliação do Storyboard                       |                                                                |          |          |
-| Avaliação da Análise de Tarefas                           |                                                                |          |          |
-| Planejamento da Avaliação do Protótipo de Papel           |                                                                |          |          |
-| Planejamento do Relato do Protótipo de Papel              |                                                                |          |          |
-| Protótipo de Papel                                        |                                                                |          |          |
-| Verificação do grupo (inclui planejamento da verificação) |                                                                |          |          |
-| Verificação do grupo + 1                                  |                                                                |          |          |
-| **Total de documentos criados:**                          |                                                                |          |          |
-| **Total de documentos revisados:**                        |                                                                |          |          |
+| Item | Lucas Sales | Evellyn Rocha | Aluno 03 |
+| --- | :---: | :---: | :---: |
+| **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | |
+| Execução da Avaliação do Storyboard | | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultado_story_eve.md) | |
+| Avaliação da Análise de Tarefas | | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultadohta_eve.md) | |
+| Planejamento da Avaliação do Protótipo de Papel | | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/planeja_prototipopapel_eve.md) | |
+| Planejamento do Relato do Protótipo de Papel | | | |
+| Protótipo de Papel | | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/resultados_papel_eve.md) | |
+| Verificação do grupo (inclui planejamento da verificação) | | | |
+| Verificação do grupo + 1 | | | |
+| **Total de documentos criados:** | | | |
+| **Total de documentos revisados:** | | | |
 
 ### Etapa 6
 
-| Item                                                      |                          Lucas Sales                           | Aluno 02 | Aluno 03 |
-| --------------------------------------------------------- | :------------------------------------------------------------: | :------: | :------: |
-| **Funcionalidade**                                        | Mensagem de voz, com transcrição e opção de visualização única |          |          |
-| Execução da Avaliação do Storyboard                       |                                                                |          |          |
-| Avaliação da Análise de Tarefas                           |                                                                |          |          |
-| Planejamento da Avaliação do Protótipo de Papel           |                                                                |          |          |
-| Planejamento do Relato do Protótipo de Papel              |                                                                |          |          |
-| Protótipo de Papel                                        |                                                                |          |          |
-| Verificação do grupo (inclui planejamento da verificação) |                                                                |          |          |
-| Verificação do grupo + 1                                  |                                                                |          |          |
-| **Total de documentos criados:**                          |                                                                |          |          |
-| **Total de documentos revisados:**                        |                                                                |          |          |
+| Item | Lucas Sales | Evellyn Rocha | Aluno 03 |
+| --- | :---: | :---: | :---: |
+| **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | |
+| Execução da Avaliação do Storyboard | | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultado_story_eve.md) | |
+| Avaliação da Análise de Tarefas | | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultadohta_eve.md) | |
+| Planejamento da Avaliação do Protótipo de Papel | | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/planeja_prototipopapel_eve.md) | |
+| Planejamento do Relato do Protótipo de Papel | | | |
+| Protótipo de Papel | | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/resultados_papel_eve.md) | |
+| Verificação do grupo (inclui planejamento da verificação) | | | |
+| Verificação do grupo + 1 | | | |
+| **Total de documentos criados:** | | | |
+| **Total de documentos revisados:** | | | |
 
 ### Etapa 7
 
-| Item                                                      |                          Lucas Sales                           | Aluno 02 | Aluno 03 |
-| --------------------------------------------------------- | :------------------------------------------------------------: | :------: | :------: |
-| **Funcionalidade**                                        | Mensagem de voz, com transcrição e opção de visualização única |          |          |
-| Atas e apresentações                                      |                                                                |          |          |
-| Cronograma                                                |                                                                |          |          |
-| Relato dos Resultados do Protótipo de Alta Fidelidade     |                                                                |          |          |
-| Verificação do grupo (inclui planejamento da verificação) |                                                                |          |          |
-| Verificação do grupo + 1                                  |                                                                |          |          |
-| **Total de documentos criados:**                          |                                                                |          |          |
-| **Total de documentos revisados:**                        |                                                                |          |          |
+| Item | Lucas Sales | Evellyn Rocha | Aluno 03 |
+| --- | :---: | :---: | :---: |
+| **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | |
+| Atas e apresentações | | | |
+| Cronograma | | | |
+| Relato dos Resultados do Protótipo de Alta Fidelidade | | [1](./design_avaliacao_desenvolvimento/nivel_3/Relato_resultados_Evellyn.md) | |
+| Verificação do grupo (inclui planejamento da verificação) | | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_7/verificacao_etapa_7.md) | |
+| Verificação do grupo + 1 | | | |
+| **Total de documentos criados:** | | | |
+| **Total de documentos revisados:** | | | |
 
 ### Etapa 8
 
-| Item                                               |                          Lucas Sales                           | Aluno 02 | Aluno 03 |
+| Item                                               |                          Lucas Sales                           | Evellyn Rocha | Aluno 03 |
 | -------------------------------------------------- | :------------------------------------------------------------: | :------: | :------: |
-| **Funcionalidade**                                 | Mensagem de voz, com transcrição e opção de visualização única |          |          |
+| **Funcionalidade**                                 | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares         |          |
 | V&V - Cenários                                     |                                                                |          |          |
 | V&V - Personas                                     |                                                                |          |          |
 | V&V - Guia de Estilo                               |                                                                |          |          |
