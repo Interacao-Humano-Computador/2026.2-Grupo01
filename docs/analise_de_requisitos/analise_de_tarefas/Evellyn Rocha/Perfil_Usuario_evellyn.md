@@ -22,39 +22,64 @@ Essas informações auxiliam a equipe de projeto a compreender o público para o
 
 ### 1.1.1. Perfil do usuário da funcionalidade
 
-A funcionalidade analisada considera estudantes universitários que utilizam o Microsoft Teams para acompanhar disciplinas, acessar materiais, consultar atividades e realizar entregas acadêmicas.
+A funcionalidade analisada considera estudantes universitários da Universidade de Brasília que desejam solicitar o aproveitamento de estudos e a dispensa de componentes curriculares com base em disciplinas cursadas anteriormente, seja em outra instituição de ensino ou em outro curso.
+
+O público-alvo é composto por estudantes que precisam compreender os procedimentos acadêmicos, reunir documentos comprobatórios, relacionar disciplinas cursadas aos componentes curriculares da UnB e acompanhar o resultado da solicitação.
 
 | Característica | Perfil identificado |
 |---|---|
 | **Papel** | Estudante universitário |
 | **Instituição** | Universidade de Brasília (UnB) |
-| **Curso** | Matemática |
-| **Faixa etária** | Jovens adultos, com referência inicial de 25 anos |
-| **Semestre** | 3º semestre |
-| **Frequência de uso do Teams** | Quase diariamente |
-| **Experiência com tecnologia** | Boa familiaridade com ferramentas digitais e plataformas de comunicação |
-| **Atitude perante a tecnologia** | Positiva; demonstra interesse e facilidade para utilizar recursos tecnológicos |
-| **Estilo de aprendizado** | Aprende com facilidade, explorando ferramentas e buscando informações quando necessário |
-| **Aplicações mais utilizadas** | Microsoft Teams e ferramentas digitais utilizadas nas atividades acadêmicas |
-| **Conhecimento do domínio** | Conhece a rotina universitária e precisa acompanhar conteúdos, orientações e atividades das disciplinas |
-| **Atividades principais** | Acessar canais de disciplinas, consultar publicações, localizar atividades, responder questões, anexar arquivos e realizar entregas |
-| **Objetivos** | Acompanhar as disciplinas, encontrar rapidamente as atividades e concluir as entregas dentro dos prazos |
-| **Necessidades** | Organização das informações, identificação clara das atividades, acesso às instruções e confirmação do envio |
-| **Possíveis dificuldades** | Localizar publicações antigas, identificar prazos e verificar se uma atividade foi realmente entregue |
+| **Faixa etária** | Não definida. Pode abranger estudantes de diferentes faixas etárias. |
+| **Formação acadêmica** | Ensino superior em andamento |
+| **Experiência com tecnologia** | Utilização de ferramentas digitais e plataformas de apoio às atividades acadêmicas |
+| **Experiência com o Microsoft Teams** | Plataforma utilizada como ambiente proposto para disponibilização dos serviços acadêmicos |
+| **Experiência com procedimentos acadêmicos** | Pode variar conforme a trajetória acadêmica e a experiência anterior do estudante |
+| **Conhecimento do domínio** | Necessita compreender os procedimentos de aproveitamento de estudos, dispensa de componentes curriculares e documentação exigida |
+| **Atividades principais** | Acessar os Serviços Acadêmicos, preencher informações, associar disciplinas, anexar documentos, revisar e enviar a solicitação |
+| **Objetivos** | Solicitar a análise de disciplinas cursadas anteriormente e acompanhar o andamento do pedido |
+| **Necessidades** | Instruções claras, organização das etapas, facilidade para anexar documentos, confirmação de envio e acompanhamento da solicitação |
+| **Possíveis dificuldades** | Compreender o procedimento, identificar os componentes curriculares equivalentes, reunir a documentação necessária e acompanhar o andamento do pedido |
 
 ### 1.1.2. Síntese do perfil
 
-O perfil considerado corresponde a um estudante universitário jovem, com familiaridade com tecnologia e utilização frequente do Microsoft Teams como ferramenta de apoio às atividades acadêmicas. É um usuário que aprende com facilidade e consegue explorar os recursos da plataforma de maneira relativamente independente.
+O perfil considerado corresponde a um estudante universitário que precisa solicitar o aproveitamento de estudos ou a dispensa de componentes curriculares na Universidade de Brasília.
 
-No contexto da funcionalidade analisada, seu principal objetivo é acessar o canal da disciplina, localizar uma atividade, compreender as instruções, realizá-la e confirmar sua entrega. Dessa forma, a interface deve favorecer a organização das informações, a localização das atividades e a clareza dos retornos apresentados pelo sistema.
+Esse estudante pode ter cursado disciplinas anteriormente em outra instituição de ensino ou em outro curso e deseja verificar a possibilidade de aproveitamento dessas disciplinas em sua formação atual.
 
-**Observação metodológica:** este perfil é uma caracterização preliminar construída a partir das informações disponíveis para o projeto. As características e possíveis dificuldades deverão ser validadas ou ajustadas caso sejam realizadas entrevistas, questionários ou outras atividades de coleta de dados com estudantes.
+Durante esse processo, precisa compreender os procedimentos institucionais, informar seus dados acadêmicos, identificar as disciplinas cursadas, relacioná-las aos componentes curriculares correspondentes na UnB e apresentar documentos comprobatórios.
+
+A proposta de disponibilizar essa funcionalidade no canal UnB do Microsoft Teams busca facilitar o acesso ao serviço, centralizando as etapas de preenchimento, envio e acompanhamento em um ambiente digital.
+
+Dessa forma, a interface deve priorizar a clareza das instruções, a organização das informações, a orientação durante a associação das disciplinas e a apresentação de mensagens de confirmação e estados da solicitação.
+
+Observação metodológica: este perfil representa uma caracterização do público-alvo da funcionalidade. Algumas características individuais ainda precisam ser investigadas por meio de entrevistas ou questionários. As informações obtidas com o entrevistado são apresentadas separadamente, evitando generalizar a experiência de uma única pessoa para todos os estudantes.
 
 ### 1.1.3. Registro da entrevista
 
-Como parte do processo, foi realizada uma entrevista com um estudante universitário, seguindo o roteiro elaborado para investigar suas características, experiências, hábitos e dificuldades relacionadas ao uso do Microsoft Teams no contexto acadêmico.
+Como parte do processo de coleta de dados, foi realizada uma conversa com um estudante que já havia passado por uma mudança de curso e precisou solicitar o aproveitamento de disciplinas cursadas anteriormente por meio do Sistema Eletrônico de Informações (SEI).
 
-A entrevista foi registrada em vídeo, com o objetivo de documentar as respostas do participante e auxiliar na análise das informações coletadas.
+A escolha desse participante foi intencional, pois ele já havia vivenciado o procedimento que a funcionalidade proposta busca facilitar. Assim, foi possível obter informações de alguém que conhecia as etapas do processo e havia enfrentado dificuldades durante sua realização.
+
+Durante a conversa, o entrevistado relatou que precisou utilizar o SEI para solicitar o aproveitamento das disciplinas, mas considerou o procedimento complicado. Ao conhecer a proposta de disponibilizar essa funcionalidade no canal UnB do Microsoft Teams, demonstrou interesse e afirmou que gostaria de contar com esse recurso.
+
+O relato contribuiu para identificar uma dificuldade relacionada à complexidade do procedimento atual e reforçou a importância de oferecer uma experiência mais organizada e acessível aos estudantes.
+
+A conversa também ajudou a direcionar a análise para necessidades específicas da funcionalidade, como:
+
+Orientações claras sobre como iniciar a solicitação;
+
+Facilidade para informar a instituição de origem;
+
+Organização das disciplinas cursadas e dos componentes curriculares correspondentes;
+
+Orientação sobre os documentos necessários;
+
+Facilidade para anexar o Histórico Escolar Oficial e as Ementas;
+
+Confirmação de que a solicitação foi enviada;
+
+Possibilidade de acompanhar o andamento do pedido.
 
 ### Vídeo 1 – Avaliação do Microsoft Teams: Perfil Estudante
 
@@ -71,20 +96,21 @@ A tabela a seguir organiza as informações levantadas sobre o estudante de refe
 | Característica | Dados do perfil |
 |---|---|
 | **Dados demográficos** | 25 anos. Sexo e status socioeconômico não informados. |
-| **Experiência no cargo que ocupa** | Papel: estudante universitário. Cursa Matemática na Universidade de Brasília (UnB), no 3º semestre. |
+| **Experiência no cargo que ocupa** | 
+Papel: estudante universitário. O entrevistado já passou por uma mudança de curso Universidade de Brasília (UnB), no 3º semestre. |
 | **Informações sobre a instituição** | Universidade de Brasília (UnB). |
-| **Educação** | Ensino superior em andamento, na área de Matemática. Aprende com facilidade. |
+| **Educação** | Ensino superior em andamento, na área de Matemática. Aprende com facilidade.O entrevistado cursou disciplinas anteriormente e precisou solicitar o aproveitamento após a mudança de curso. |
 | **Experiência com computadores** | Demonstra familiaridade com tecnologia. Tempo de experiência e habilidades específicas ainda não investigados. |
-| **Experiência com produto específico ou ferramentas semelhantes** | Utiliza o Microsoft Teams quase diariamente. Experiência com outras plataformas ainda não investigada. |
+| **Experiência com produto específico ou ferramentas semelhantes** | Utiliza o Microsoft Teams quase diariamente. Utilizou o Sistema Eletrônico de Informações (SEI) para solicitar o aproveitamento de disciplinas. |
 | **Tecnologia disponível** | Dispositivos utilizados, acesso à internet e condições de acesso ainda não investigados. |
 | **Treinamento** | Aprende com facilidade. Preferência por tutoriais, exploração individual ou orientação de terceiros ainda não investigada. |
-| **Atitudes e valores** | Perfil interessado e familiarizado com tecnologia. Preferências específicas e comportamento diante de novas funcionalidades ainda não investigados. |
+| **Atitudes e valores** | Demonstrou interesse na proposta de disponibilizar a funcionalidade no canal UnB do Microsoft Teams.. |
 | **Conhecimento do domínio** | Conhece o contexto acadêmico universitário. Familiaridade específica com os recursos do Teams ainda precisa ser investigada. |
-| **Objetivos** | Acompanhar as disciplinas, acessar informações acadêmicas e realizar atividades disponibilizadas pelos professores. |
-| **Tarefas** | Acessar canais de disciplinas, consultar publicações, localizar atividades, ler instruções, responder questões, anexar arquivos e realizar entregas. |
+| **Objetivos** | Solicitar o aproveitamento de disciplinas cursadas anteriormente e verificar a possibilidade de dispensa de componentes curriculares.. |
+| **Tarefas** | Informar dados acadêmicos, identificar disciplinas cursadas, reunir documentos comprobatórios e encaminhar a solicitação para análise |
 | **Gravidade dos erros** | Ainda não investigada. É necessário verificar as consequências de erros ao enviar atividades ou perder prazos. |
-| **Motivação** | Utiliza frequentemente ferramentas digitais no contexto acadêmico. Motivações específicas ainda não investigadas. |
-| **Idiomas e jargões** | Não investigados. |
+| **Motivação** | Demonstrou interesse em uma funcionalidade no Teams que facilite o acesso ao procedimento acadêmico. |
+| **Idiomas e jargões** | Ingles e espanhol. |
 
 
 ---
@@ -101,8 +127,7 @@ Antes de iniciar cada atividade de coleta de dados, os participantes receberam i
 
 Os Termos de Consentimento utilizados durante o processo de coleta de dados estão disponíveis para consulta nos links abaixo:
 
-- [Termo de Consentimento Livre e Esclarecido (TCLE) — Entrevistas (PDF)](INSERIR-LINK-DO-PDF)
-- [Termo de Consentimento Livre e Esclarecido (TCLE) — Grupo de Foco (PDF)](INSERIR-LINK-DO-PDF)
+TCLE da entrevista: [Inserir link do documento]
 
 # 3. Referências bibliográficas
 

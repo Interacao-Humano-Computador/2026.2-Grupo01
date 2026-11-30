@@ -1,8 +1,8 @@
-## Tabela de contribuição
+# Tabela de contribuição
 
-| Data       | Contribuição                                                                                                  | Autor(es)     | Revisor(es) |
-| ---------- | ------------------------------------------------------------------------------------------------------------- | ------------- | ----------- |
-|15/11/2026 | Criação da página separada por estudante                                                                                           | Evellyn Rocha   | João Paulo            |
+| Data | Contribuição | Autor(es) | Revisor(es) |
+|---|---|---|---|
+| 15/11/2026 | Criação da página separada por estudante | Evellyn Rocha | João Paulo |
 
 # Coleta de Dados
 
@@ -12,20 +12,19 @@ De acordo com a Seção 5.2 do livro *Interação Humano-Computador*, a coleta d
 
 Para isso, podem ser utilizadas técnicas como entrevistas e questionários, permitindo reunir informações que servirão de base para a identificação de necessidades e para a elaboração de artefatos de análise de IHC, como perfis de usuários, personas, cenários e modelos de tarefas.
 
-Neste projeto, a coleta de dados está direcionada aos estudantes universitários que utilizam o Microsoft Teams como ferramenta de apoio às atividades acadêmicas. Busca-se compreender seus hábitos de utilização da plataforma, sua familiaridade com os recursos disponíveis e suas dificuldades ao acessar canais de disciplinas, localizar atividades e realizar entregas.
+Neste projeto, a coleta de dados está direcionada aos estudantes universitários que utilizam o Microsoft Teams como ferramenta de apoio às atividades acadêmicas. Busca-se compreender suas experiências com os procedimentos acadêmicos, especialmente em relação à solicitação de aproveitamento de estudos e dispensa de componentes curriculares, além de identificar dificuldades enfrentadas durante esse processo.
 
-Para orientar esse levantamento, foi elaborado um roteiro de entrevista adaptado ao contexto dos estudantes e à funcionalidade analisada.
+Para orientar esse levantamento, foi elaborado um roteiro de entrevista adaptado ao contexto dos estudantes e à funcionalidade analisada. Também foi realizada uma conversa com um estudante que já passou pelo processo de aproveitamento de disciplinas após uma mudança de curso, permitindo obter informações de alguém que possui experiência prática com o procedimento.
 
 ![Referência teórica sobre coleta de dados](../../../../assets/coleta_ref_evellyn.png)
 
 **Figura 1 – Referência teórica sobre os dados a serem coletados dos usuários.**
 
-
 *Fonte: Livro Interação Humano-Computador, Seção 5.2, páginas 134 e 135.*
 
 ## 2. Roteiro de Entrevista para Estudantes Universitários
 
-O roteiro foi organizado em 13 categorias, com perguntas destinadas a compreender o perfil dos estudantes, sua experiência com tecnologias digitais e sua interação com o Microsoft Teams no contexto acadêmico.
+O roteiro foi organizado em 13 categorias, com perguntas destinadas a compreender o perfil dos estudantes, sua experiência com tecnologias digitais e suas necessidades relacionadas à solicitação de aproveitamento de estudos e dispensa de componentes curriculares.
 
 ### 2.1. Dados pessoais e acadêmicos
 
@@ -37,6 +36,8 @@ O roteiro foi organizado em 13 categorias, com perguntas destinadas a compreende
 
 1. Há quanto tempo você utiliza plataformas digitais para acompanhar atividades acadêmicas?
 2. Quais são suas principais atividades acadêmicas realizadas por meio dessas plataformas?
+3. Você já mudou de curso ou de instituição de ensino?
+4. Já precisou solicitar aproveitamento de disciplinas cursadas anteriormente?
 
 ### 2.3. Experiência com tecnologia
 
@@ -51,7 +52,7 @@ O roteiro foi organizado em 13 categorias, com perguntas destinadas a compreende
 3. Para quais atividades costuma utilizá-lo?
 4. O que mais gosta na plataforma?
 5. O que menos gosta ou considera difícil?
-6. Já teve dificuldades para encontrar atividades ou enviar arquivos?
+6. Considera interessante ter acesso a serviços acadêmicos diretamente pelo Teams?
 
 ### 2.5. Tecnologia disponível
 
@@ -72,53 +73,68 @@ O roteiro foi organizado em 13 categorias, com perguntas destinadas a compreende
 
 ### 2.8. Conhecimento do domínio
 
-1. Você está familiarizado com o funcionamento dos canais e equipes do Teams?
-2. Sabe localizar atividades, consultar instruções e visualizar prazos?
-3. Já utilizou outras plataformas para realizar entregas acadêmicas?
+1. Você conhece o procedimento para solicitar aproveitamento de estudos na UnB?
+2. Sabe quais documentos são necessários para realizar essa solicitação?
+3. Conhece o funcionamento do Sistema Eletrônico de Informações (SEI)?
+4. Já utilizou o SEI para solicitar aproveitamento ou dispensa de disciplinas?
 
 ### 2.9. Objetivos e tarefas
 
-1. Quais são seus principais objetivos ao utilizar o Teams?
-2. Como costuma localizar uma atividade disponibilizada pelo professor?
-3. Como realiza e envia uma atividade?
+1. Como você realizaria uma solicitação de aproveitamento de estudos?
+2. Quais etapas considera necessárias para concluir essa solicitação?
+3. Como organizaria as disciplinas cursadas anteriormente e seus possíveis componentes curriculares equivalentes na UnB?
 4. Qual etapa considera mais fácil?
 5. Qual etapa considera mais difícil?
 
 ### 2.10. Gravidade dos erros
 
-1. Já aconteceu de não conseguir enviar uma atividade ou não saber se ela foi entregue?
-2. Quais consequências essa situação poderia trazer para você?
+1. Já teve dificuldades para preencher ou encaminhar uma solicitação acadêmica?
+2. Quais consequências uma informação incorreta ou a ausência de documentos poderia trazer?
+3. Considera importante receber uma confirmação após o envio da solicitação?
 
 ### 2.11. Motivação
 
-1. O que motiva você a utilizar ferramentas digitais para acompanhar as disciplinas?
-2. Considera que essas ferramentas facilitam sua organização acadêmica?
+1. O que motivaria você a utilizar uma funcionalidade de aproveitamento de estudos dentro do Microsoft Teams?
+2. Considera que a centralização dos serviços acadêmicos facilitaria sua rotina universitária?
 
 ### 2.12. Idiomas e vocabulário
 
 1. Quais idiomas você utiliza?
-2. Tem facilidade para compreender os termos e expressões utilizados nas plataformas digitais?
+2. Tem facilidade para compreender os termos e expressões utilizados nas plataformas digitais e nos procedimentos acadêmicos?
 
 ### 2.13. Comentários adicionais
 
-1. O que você mudaria no Microsoft Teams para melhorar sua experiência como estudante?
-2. Gostaria de acrescentar alguma informação sobre sua experiência com a plataforma?
+1. O que você mudaria no processo atual de solicitação de aproveitamento de estudos?
+2. Gostaria de ter acesso a essa funcionalidade pelo canal UnB no Microsoft Teams?
+3. Que recurso considera importante para facilitar o preenchimento e o acompanhamento da solicitação?
 
-## 3. Considerações sobre a coleta
+## 3. Relato da conversa com o entrevistado
 
-O roteiro foi elaborado para orientar a entrevista e reunir informações relevantes sobre os estudantes que utilizam o Microsoft Teams no contexto acadêmico. As respostas poderão contribuir para a identificação de características do público-alvo, necessidades, dificuldades e expectativas relacionadas à funcionalidade analisada.
+Para complementar o levantamento, optei por conversar com um estudante que já havia passado por uma mudança de curso e precisou solicitar, por meio do Sistema Eletrônico de Informações (SEI), o aproveitamento de disciplinas cursadas anteriormente.
 
-As informações coletadas poderão ser utilizadas na construção e no refinamento dos perfis de usuários, personas, cenários e modelos de tarefas do projeto.
+A escolha desse entrevistado foi intencional, pois ele já havia vivenciado o procedimento que a funcionalidade proposta busca facilitar. Dessa forma, sua experiência poderia contribuir para a identificação de dificuldades reais, evitando que a análise fosse baseada apenas em suposições sobre as necessidades dos estudantes.
 
+Durante a conversa, o entrevistado relatou que precisou utilizar o SEI para solicitar o aproveitamento das disciplinas, mas considerou o procedimento complicado. Ao ser apresentada a proposta de disponibilizar essa funcionalidade no canal UnB do Microsoft Teams, demonstrou interesse e afirmou que gostaria de contar com esse recurso, pois acredita que facilitaria o acesso ao serviço acadêmico.
 
-# 4. Referências bibliográficas
+Esse relato reforçou a relevância da proposta de centralizar a solicitação no Microsoft Teams, oferecendo um fluxo mais organizado para o preenchimento das informações, o envio dos documentos e o acompanhamento do pedido.
+
+## 4. Considerações sobre a coleta
+
+O roteiro foi elaborado para orientar a entrevista e reunir informações relevantes sobre os estudantes que utilizam o Microsoft Teams no contexto acadêmico, especialmente aqueles que já passaram ou poderão passar pelo processo de aproveitamento de estudos.
+
+A conversa com um estudante que já realizou esse procedimento pelo SEI permitiu identificar uma dificuldade relacionada à complexidade do processo atual e uma necessidade de simplificação do acesso ao serviço. Além disso, a manifestação de interesse em disponibilizar essa funcionalidade no canal UnB do Microsoft Teams reforçou a pertinência da proposta.
+
+As informações coletadas poderão contribuir para a identificação de características do público-alvo, necessidades, dificuldades e expectativas relacionadas à funcionalidade, auxiliando na construção e no refinamento dos perfis de usuários, personas, cenários e modelos de tarefas do projeto.
+
+## 5. Referências bibliográficas
 
 BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Computador*. Rio de Janeiro: Elsevier / Campus, 2010.
 
 DIAPER, Dan. Hierarchical Task Analysis (HTA). In: DIAPER, Dan; STANTON, Neville (Eds.). *The Handbook of Task Analysis for Human-Computer Interaction*. Mahwah, NJ: Lawrence Erlbaum Associates, 2003. p. 67-142.
 
 ---
-# 5. Agradecimentos
+
+# 6. Agradecimentos
 
 Agradeço à ferramenta de Inteligência Artificial ChatGPT pelo apoio durante o desenvolvimento deste documento, especialmente na organização do conteúdo, na estruturação e formatação das tabelas em Markdown e na adequação da apresentação do material para publicação no GitHub Pages. A ferramenta foi utilizada como apoio à elaboração e revisão da documentação, permanecendo a responsabilidade pelo conteúdo e pelas decisões do projeto com a autora.
 
@@ -126,5 +142,6 @@ Agradeço à ferramenta de Inteligência Artificial ChatGPT pelo apoio durante o
 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 |---|---|---|---|---|
-| 1.0 | 15/11 /2026 | Criação da página separada por estudante  | evellyn rocha | Lucas Sales |
-| 1.1 | 20/11/2026 | Adição de informações que já estavam no git pages, poré m em outras paginas  não separadas por estudantes  | Evellyn Rocha | João Paulo |
+| 1.0 | 15/11/2026 | Criação da página separada por estudante | Evellyn Rocha | Lucas Sales |
+| 1.1 | 20/11/2026 | Adição de informações que já estavam no GitHub Pages, porém em outras páginas não separadas por estudantes | Evellyn Rocha | João Paulo |
+| 1.2 | 30/11/2026 | Adequação da coleta de dados à funcionalidade de Aproveitamento de Estudos e inclusão do relato da conversa com estudante que já realizou o procedimento pelo SEI | Evellyn Rocha | João Paulo |
