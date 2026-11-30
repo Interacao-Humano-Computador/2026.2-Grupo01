@@ -5,8 +5,8 @@
 | Data       | Contribuição                                                                                                                                  | Autor(es)   | Revisor(es) |
 | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ----------- |
 | 05/10/2026 | Criação da página.                                                                                                                            | Lucas Sales |             |
-| 05/10/2026 | Adição das seções introdução e apropriação de tecnologia.                                                                                     | Lucas Sales |             |
-| 06/10/2026 | Adição das metas de avaliação restantes e das metas de usabilidade selecionadas, com justificativa, indicadores e faixas de valores            | João Paulo  |             |
+| 05/10/2026 | Adição das seções introdução e apropriação de tecnologia.                                                                                     | Lucas Sales | Evellyn Rocha            |
+| 06/10/2026 | Adição das metas de avaliação restantes e das metas de usabilidade selecionadas, com justificativa, indicadores e faixas de valores            | João Paulo  | Evellyn Rocha   |
 
 ## 1. Introdução
 

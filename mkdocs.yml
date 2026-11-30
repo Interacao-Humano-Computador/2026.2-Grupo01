@@ -9,7 +9,7 @@ repo_name: Interacao-Humano-Computador/2026.2-Grupo01
 repo_url: https://github.com/Interacao-Humano-Computador/2026.2-Grupo01
 
 theme:
-  name: material 
+  name: material
   language: pt-BR
 
   palette:
@@ -28,7 +28,6 @@ theme:
 nav:
   - Início: index.md
 
-  
   - Planejamento:
     - Heatmap: planejamento/heatmap.md
     - Processo de Design: planejamento/processo_de_design.md
@@ -42,7 +41,6 @@ nav:
     - Avaliação Formativa (DECIDE): planejamento/planejamento_avaliacao_decide.md
     - Relato dos Resultados: planejamento/planejamento_relato_resultados.md
 
-
   - Análise de Requisitos:
     - Coleta de dados: analise_de_requisitos/coleta_de_dados.md
     - Perfil de usuário: analise_de_requisitos/perfil_usuarios.md
@@ -50,55 +48,66 @@ nav:
     - Cenários: analise_de_requisitos/cenarios.md
 
     - Evellyn Rocha:
-        - Cenários: "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/Cenários_evellyn.md"
-        - Coleta: "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/Coleta_evellyn.md"
-        - Perfil de usuário: "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/Perfil_Usuario_evellyn.md"
-        - Personas: "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/Personas_evellyn.md"
-        - Árvores de Tarefas Concorrentes (CTT): "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/ctt_evellyn.md"
-        - Análise Hierárquica de Tarefas (HTA): "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/hta_evellyn.md"
+      - Cenários: "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/Cenários_evellyn.md"
+      - Coleta: "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/Coleta_evellyn.md"
+      - Perfil de usuário: "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/Perfil_Usuario_evellyn.md"
+      - Personas: "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/Personas_evellyn.md"
+      - Árvores de Tarefas Concorrentes (CTT): "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/ctt_evellyn.md"
+      - Análise Hierárquica de Tarefas (HTA): "analise_de_requisitos/analise_de_tarefas/Evellyn Rocha/hta_evellyn.md"
 
     - Análise de Tarefas:
-        - Análise Hierárquica de Tarefas: analise_de_requisitos/analise_de_tarefas/hta.md
-        - Análise Hierárquica de Tarefas - João Paulo: analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md
-        - Árvores de Tarefas Concorrentes: analise_de_requisitos/analise_de_tarefas/ctt.md
-        - Árvores de Tarefas Concorrentes - João Paulo: analise_de_requisitos/analise_de_tarefas/Joao_Paulo/ctt.md
+      - Análise Hierárquica de Tarefas: analise_de_requisitos/analise_de_tarefas/hta.md
+      - Análise Hierárquica de Tarefas - João Paulo: analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md
+      - Árvores de Tarefas Concorrentes: analise_de_requisitos/analise_de_tarefas/ctt.md
+      - Árvores de Tarefas Concorrentes - João Paulo: analise_de_requisitos/analise_de_tarefas/Joao_Paulo/ctt.md
 
     - Princípios Gerais do projeto: analise_de_requisitos/principios_gerais.md
     - Características Gerais: analise_de_requisitos/caracteristicas_gerais.md
     - Guia de Estilo: analise_de_requisitos/guia_estilo.md
     - Metas de usabilidade: analise_de_requisitos/metas_usabilidade.md
 
-
   - Design, avaliação, desenvolvimento:
     - Nível 1:
+      - Evellyn Rocha:
+        - Storyboard:
+          - Planejamento da avaliação: design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaostory_eve.md
+          - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultado_story_eve.md
+        - Análise de tarefas (HTA):
+          - Planejamento da avaliação: design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaohta_eve.md
+          - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultadohta_eve.md
+
       - Storyboard:
         - Planejamento da avaliação: planejamento/storyboard/planejamento_avaliacao_storyboard.md
         - Planejamento do relato dos resultados: planejamento/storyboard/planejamento_relato_resultados_storyboard.md
         - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultados_storyboard.md
-        - Relato dos resultados Evellyn : design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultado_storyboard_evellyn.md
         - João Paulo:
           - Planejamento da avaliação: design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/planejamento_storyboard_joao_paulo.md
           - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/relato_storyboard_joao_paulo.md
+
       - Análise de tarefas:
-        -  Planejamento Avaliação Formativa (DECIDE): planejamento/planejamento_avaliacao_decide.md
-        -  Planejamento Relato dos Resultados: planejamento/planejamento_relato_resultados.md
-        -  Relato dos resultados: design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/relato_resultados_analise_tarefas.md
-        -  Relato de resultados Evellyn: design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/relato-resultado-evellyn.md
+        - Planejamento Avaliação Formativa (DECIDE): planejamento/planejamento_avaliacao_decide.md
+        - Planejamento Relato dos Resultados: planejamento/planejamento_relato_resultados.md
+        - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/relato_resultados_analise_tarefas.md
         - João Paulo:
           - Planejamento da avaliação: design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/planejamento_analise_tarefas_joao_paulo.md
           - Planejamento do relato de resultados: design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/planejamento_relato_analise_tarefas_joao_paulo.md
           - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/relato_analise_tarefas_joao_paulo.md
+
     - Nível 2:
+      - Evellyn Rocha:
+        - Protótipo de papel:
+          - Planejamento da avaliação: design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/planeja_prototipopapel_eve.md
+          - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/resultados_papel_eve.md
+
       - Protótipo de papel:
         - Planejamento da avaliação: design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md
         - Planejamento do relato de resultados: design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_relato_prototipo_papel.md
-        - Planejamento do protótipo de papel Evellyn: design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel_evellyn.md
         - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md
-        - Relato dos resultados Evellyn: design_avaliacao_desenvolvimento/nivel_2/resultados_prototipo_papel_evellyn.md
         - João Paulo:
           - Planejamento da avaliação: design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/planejamento_prototipo_papel_joao_paulo.md
           - Planejamento do relato de resultados: design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/planejamento_relato_prototipo_papel_joao_paulo.md
           - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/resultados_prototipo_papel_joao.md
+
     - Nível 3:
       - Teste de usabilidade:
         - Planejamento da avaliação: design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md
@@ -113,24 +122,25 @@ nav:
         - Evellyn Rocha:
           - Relato dos resultados: design_avaliacao_desenvolvimento/nivel_3/Relato_resultados_Evellyn.md
 
-
   - Atas e Apresentações: atas/reunioes.md
+
   - Inspeção:
     - Inspeções dos grupos:
-        - Inspeção etapa 1: inspecoes/inspecao.md
+      - Inspeção etapa 1: inspecoes/inspecao.md
     - Listas de verificação:
-        - Etapa 1:
-            - Lista de verificação etapa 1: inspecoes/listas_de_verificacao/verificacao_etapa_1/verificacao_etapa_1.md
-        - Etapa 2:
-            - Lista de verificação etapa 2: inspecoes/listas_de_verificacao/verificacao_etapa_2/verificacao_etapa_2.md
-        - Etapa 3:
-            - Lista de verificação etapa 3: inspecoes/listas_de_verificacao/verificacao_etapa_3/verificacao_etapa_3.md
-        - Etapa 4:
-            - Lista de verificação etapa 4: inspecoes/listas_de_verificacao/verificacao_etapa_4/verificacao_etapa_4.md
-        - Etapa 5:
-            - Lista de verificação etapa 5: inspecoes/listas_de_verificacao/verificacao_etapa_5/verificacao_etapa_5.md
-        - Etapa 7:
-            - Lista de verificação etapa 7: inspecoes/listas_de_verificacao/verificacao_etapa_7/verificacao_etapa_7.md
+      - Etapa 1:
+        - Lista de verificação etapa 1: inspecoes/listas_de_verificacao/verificacao_etapa_1/verificacao_etapa_1.md
+      - Etapa 2:
+        - Lista de verificação etapa 2: inspecoes/listas_de_verificacao/verificacao_etapa_2/verificacao_etapa_2.md
+      - Etapa 3:
+        - Lista de verificação etapa 3: inspecoes/listas_de_verificacao/verificacao_etapa_3/verificacao_etapa_3.md
+      - Etapa 4:
+        - Lista de verificação etapa 4: inspecoes/listas_de_verificacao/verificacao_etapa_4/verificacao_etapa_4.md
+      - Etapa 5:
+        - Lista de verificação etapa 5: inspecoes/listas_de_verificacao/verificacao_etapa_5/verificacao_etapa_5.md
+      - Etapa 7:
+        - Lista de verificação etapa 7: inspecoes/listas_de_verificacao/verificacao_etapa_7/verificacao_etapa_7.md
+
   - Entrevistas: Entrevistas/entrevistas.md
 
   - Entrega Final: entrega_final.md
