@@ -29,6 +29,14 @@ Com base nessa fundamentação, foi elaborada uma persona que representa um estu
 
 ## 1.2. Persona: João Lima
 
+![Fotografia do entrevistado](../../../../assets/entrevistado_aproveitamento.png)
+
+**Figura X – Entrevistado que compartilhou sua experiência com o procedimento de aproveitamento de estudos pelo SEI.**
+
+*Fonte: Registro da entrevista, mediante autorização do participante.*
+
+
+
 **João Lima – Estudante de Matemática da UnB**
 
 *“Aprendizado rápido e gosta de tecnologia.”*
@@ -51,36 +59,55 @@ Costuma explorar as funcionalidades das ferramentas que utiliza e prefere resolv
 
 ### Habilidades
 
-João Lima possui facilidade de aprendizagem e boa capacidade de adaptação a novas tecnologias. Tem familiaridade com computadores, navegação na internet, ferramentas digitais de comunicação e plataformas acadêmicas. Aprende rapidamente por meio da exploração das funcionalidades e consegue identificar sozinho os caminhos necessários para executar tarefas conhecidas. Também possui facilidade para interpretar instruções e organizar informações.
+João Lima possui facilidade de aprendizagem e boa capacidade de adaptação a novas tecnologias. Tem familiaridade com computadores, navegação na internet, ferramentas digitais de comunicação e plataformas acadêmicas. Consegue utilizar recursos digitais de maneira independente e interpretar instruções para realizar tarefas.
+
+No contexto acadêmico, demonstra capacidade de organizar informações e reunir documentos necessários para resolver demandas relacionadas à sua formação. Entretanto, procedimentos institucionais mais complexos, como a solicitação de aproveitamento de estudos pelo Sistema Eletrônico de Informações (SEI), podem exigir maior orientação.
 
 ### Tarefas
 
-- Acessar o Microsoft Teams diariamente para acompanhar as disciplinas.
-- Entrar nas equipes e nos canais correspondentes às matérias da graduação.
-- Consultar publicações e materiais disponibilizados pelos professores.
-- Localizar atividades e verificar suas instruções e prazos.
-- Realizar atividades acadêmicas, elaborando respostas ou preparando arquivos.
-- Anexar documentos e revisar os arquivos antes do envio.
-- Entregar atividades pela plataforma e verificar a confirmação da submissão.
+- Acessar o Microsoft Teams e entrar no espaço de Serviços Acadêmicos.
+
+- Localizar a funcionalidade de Aproveitamento de Estudos e Dispensa de Componentes Curriculares.
+
+- Conferir os dados acadêmicos apresentados, como nome, matrícula e curso.
+
+- Informar a instituição de origem das disciplinas cursadas anteriormente.
+
+- Identificar as disciplinas que deseja solicitar para aproveitamento.
+
+- Associar cada disciplina cursada ao componente curricular correspondente na UnB.
+
+- Selecionar a classificação do componente curricular: Obrigatória, Optativa ou Módulo Livre.
+
+- Anexar o Histórico Escolar Oficial e as Ementas das disciplinas em formato PDF.
+
+- Revisar as informações preenchidas e os documentos anexados.
+
+- Enviar a solicitação e verificar a confirmação e o número de protocolo apresentado pelo protótipo.
+
+-Acompanhar o andamento da solicitação na área disponibilizada pela funcionalidade.
 
 ### Relacionamentos
 
-- **Professores:** responsáveis por disponibilizar atividades, orientações, materiais didáticos e prazos de entrega.
-- **Colegas de curso:** compartilham informações sobre disciplinas, trabalhos e dúvidas acadêmicas.
-- **Monitores:** auxiliam na compreensão dos conteúdos e na resolução de dúvidas relacionadas às disciplinas.
+- **Coordenação do curso:** responsável pela análise acadêmica da solicitação e pela avaliação dos documentos apresentados.
+- **Sistema Eletrônico de Informações (SEI):** sistema utilizado no procedimento institucional atual, que serve como referência para a proposta de simplificação do acesso ao serviço.
 - **Universidade de Brasília (UnB):** instituição na qual desenvolve sua formação acadêmica.
 
 ### Requisitos
 
-João Lima precisa de uma plataforma que permita localizar rapidamente as atividades das disciplinas, consultar instruções de maneira organizada, realizar respostas e anexar arquivos sem dificuldades. Também necessita de mecanismos claros para revisar o material antes da submissão e confirmar que a atividade foi efetivamente entregue.
+João Lima precisa de uma plataforma que facilite o acesso à solicitação de aproveitamento de estudos, apresentando instruções claras e etapas organizadas. A funcionalidade deve permitir a conferência dos dados acadêmicos, o preenchimento das informações sobre as disciplinas cursadas, a associação aos componentes curriculares da UnB e a anexação dos documentos necessários.
+
+Também precisa de orientações para selecionar corretamente a classificação dos componentes curriculares, revisar as informações antes do envio e receber uma confirmação clara de que a solicitação foi registrada. Além disso, é importante que consiga acompanhar o andamento do pedido sem precisar procurar informações em diferentes ambientes.
 
 ### Expectativas
 
-Espera que o Microsoft Teams apresente as atividades de maneira organizada e intuitiva, com títulos, instruções e prazos facilmente identificáveis. Acredita que a entrega deve ser um processo simples, com opções de envio bem destacadas e feedback imediato após a submissão. Por possuir facilidade com tecnologia, espera conseguir realizar suas tarefas sem depender de orientações externas ou percorrer muitos menus para encontrar os recursos necessários.
+Espera que o Microsoft Teams disponibilize a funcionalidade em um local de fácil acesso, preferencialmente no canal UnB, centralizando as etapas da solicitação em um único ambiente. Acredita que o procedimento deve ser simples, intuitivo e apresentar orientações suficientes para evitar dúvidas durante o preenchimento.
+
+Por já ter vivenciado o processo de aproveitamento de estudos pelo SEI e considerado o procedimento complicado, espera que a nova proposta facilite a realização da solicitação, reduza a dificuldade de compreensão das etapas e permita acompanhar o andamento do pedido com maior facilidade.
 
 ### Frase representativa
 
-> "Quero encontrar rapidamente o que preciso fazer, realizar minha atividade sem complicações e ter certeza de que ela foi entregue corretamente."
+> "Gostaria de conseguir solicitar o aproveitamento das disciplinas de forma mais simples, sem precisar passar por um procedimento complicado, e acompanhar o andamento do pedido em um só lugar."
 
 ## 2 Referências bibliográficas
 
