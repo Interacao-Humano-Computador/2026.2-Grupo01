@@ -133,6 +133,8 @@ nav:
             - Lista de verificação etapa 7: inspecoes/listas_de_verificacao/verificacao_etapa_7/verificacao_etapa_7.md
   - Entrevistas: Entrevistas/entrevistas.md
 
+  - Entrega Final: entrega_final.md
+
 markdown_extensions:
   - admonition
   - attr_list
