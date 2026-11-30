@@ -13,13 +13,13 @@ Para representar e analisar essas tarefas, foram utilizadas as técnicas de **An
 Foi realizada uma entrevista individual com um dos usuários, buscando compreender seu perfil, experiência profissional, familiaridade com tecnologias e principais atividades realizadas no ambiente de trabalho. A entrevista também permitiu identificar características relevantes para a definição da persona, dos cenários e da análise das tarefas realizadas pelo usuário.
 
 
-[Link da entrevista](https://youtu.be/RpDdo0f117A)
+[Link da entrevista](https://youtu.be/F5vE9L48dOA)
 
 ### Grupo de foco
 
 Foi realizado um grupo de foco com três usuários, com o objetivo de compreender suas experiências, características profissionais, formas de utilização de tecnologias e atividades realizadas no ambiente de trabalho. A discussão permitiu comparar diferentes perspectivas dos participantes e identificar padrões e diferenças relevantes para a construção dos perfis de usuário, personas, cenários e análise das tarefas.
 
-[Link do grupo de foco](https://youtu.be/RpDdo0f117A)
+[Link do grupo de foco](https://youtu.be/r6WI7RXCuH4)
 
 
 ## Histórico de versão
