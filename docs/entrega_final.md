@@ -27,6 +27,17 @@ O ciclo de vida é detalhado no documento [ciclo_de_vida.md](./planejamento/cicl
 
 ## O(s) resultado(s) alcançado(s) com a execução do projeto (em relação ao objetivo do projeto).
 
+**Objetivo do projeto:** avaliar o uso do Microsoft Teams no contexto acadêmico e propor um reprojeto centrado no usuário, funcionalidade por funcionalidade.
+
+**O que foi alcançado:**
+
+1. **Três níveis de avaliação, sempre com usuários reais.** Cada integrante modelou e avaliou a sua funcionalidade em baixa fidelidade (storyboard e análise de tarefas), em protótipo de papel e em protótipo de alta fidelidade, com os relatos publicados em [Nível 1](./design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultados_storyboard.md), [Nível 2](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md) e [Nível 3](./design_avaliacao_desenvolvimento/nivel_3/resultados_teste_usabilidade.md).
+2. **Artefatos de requisitos que sustentam o reprojeto:** [perfil de usuário](./analise_de_requisitos/perfil_usuario_grupo.md), [personas](./analise_de_requisitos/personas.md), [cenários](./analise_de_requisitos/cenarios.md), [HTA e CTT](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md), [metas de usabilidade](./analise_de_requisitos/metas_usabilidade.md), [princípios gerais](./analise_de_requisitos/principios_gerais.md) e [guia de estilo](./analise_de_requisitos/guia_estilo.md).
+3. **Lista de problemas, validações e sugestões por funcionalidade**, com gravidade e ações de reprojeto. No agendamento de reunião com o coordenador, o [teste de alta fidelidade](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/relato_alta_fidelidade_joao_paulo.md) com 3 participantes resultou em 2 problemas, validações do que funcionou e 1 sugestão, e os problemas observados no protótipo de papel não se repetiram.
+4. **Verificação do trabalho:** [listas de verificação](./inspecoes/inspecao.md) de cada etapa, feitas pelos integrantes.
+
+Cada integrante detalha os resultados da sua funcionalidade no seu relato individual, listado nas tabelas de artefatos por integrante.
+
 
 
 ## Uma tabela sintetizando quais ferramentas e onde elas foram utilizadas em cada etapa do projeto.
@@ -50,6 +61,7 @@ O ciclo de vida é detalhado no documento [ciclo_de_vida.md](./planejamento/cicl
 ## Uma tabela sintetizando quais técnicas foram utilizadas na execução do projeto com o(s) nome(s) do(s) participantes(s) do grupo usou/usaram cada uma das técnicas;
 
 
+
 ## Tabela de relação artefatos e atividades realizados por integrante.
 
 ### Etapa 1
@@ -69,7 +81,7 @@ O ciclo de vida é detalhado no documento [ciclo_de_vida.md](./planejamento/cicl
 | **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
 | Atas e apresentações (artefatos) |  |  | [1](./atas/reunioes.md) |
 | Aspectos Éticos |  | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Perfil_Usuario_evellyn.md) | [1](./Entrevistas/entrevista_joao.md) |
-| Análise de Tarefas - GOMS |  |  |  |
+| Análise de Tarefas - GOMS |  |  | [1](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/ctt.md) |
 | Análise de Tarefas - CTT |  | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/ctt_evellyn.md) | [1](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/ctt.md) |
 | Análise de Tarefas - HTA |  | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/hta_evellyn.md) | [1](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md) |
 | Perfil de Usuário |  | [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Perfil_Usuario_evellyn.md) | [1](./analise_de_requisitos/perfil_usuario_grupo.md) |
@@ -211,6 +223,18 @@ O ciclo de vida é detalhado no documento [ciclo_de_vida.md](./planejamento/cicl
 - **Dificuldades:**
 1. Apesar de haver muito material teórico sobre os processos e resultados, a execução pode ser confusa, pois saber a base de um método não significa saber aplicá-lo, e a falta de experiência em projetos de IHC pode dificultar a execução.
 2. A validação com usuário é muito complexa de ser feita, mesmo tendo grande base teórica, a aplicação da teoria exige costume com esta, os papéis de moderadores, observadores, exigem direcionar o usuário para se obter um dado que oriente a pesquisa, sem influenciar a decisão do mesmo.
+
+### João Paulo da Silva Pereira
+
+- **Facilidades:**
+1. A funcionalidade de agendar reunião com o coordenador tem um fluxo curto e bem delimitado (seis passos na HTA), o que facilitou manter HTA, CTT, storyboard e protótipos coerentes entre si.
+2. A sequência de níveis permitiu reaproveitar os achados: a dificuldade de identificar o coordenador na lista de sugestões, apontada na avaliação do storyboard, orientou o desenho do protótipo de papel e, depois, o de alta fidelidade.
+3. Os participantes eram estudantes da UnB que já usavam o Teams, o que tornou o recrutamento acessível e as sessões de alta fidelidade possíveis em um mesmo dia.
+
+- **Dificuldades:**
+1. A troca de site depois da Entrega 1 (do Oppia para o Teams) obrigou a refazer parte do trabalho já planejado.
+2. Conduzir as sessões com usuários exige dominar os papéis de moderador, observador e simulador e manter a mesma orientação em todas as sessões. Em uma das sessões de alta fidelidade, por exemplo, o moderador deixou a escolha livre entre "coordenador ou professor", e isso diferiu das demais.
+3. A amostra pequena, só de estudantes que já usam o Teams, limita o quanto os resultados valem para quem nunca usou a plataforma.
 
 
 ## Uma tabela sintetizando as ferramentas de IA Generativa apresentando as vantagens e desvantagens (as facilidades e dificuldades encontradas) no uso da ferramenta.
