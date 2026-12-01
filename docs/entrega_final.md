@@ -357,6 +357,14 @@ Os nomes seguem os registros do repositório. Cada integrante confere a sua linh
 
 ## Uma tabela sintetizando as ferramentas de IA Generativa apresentando as vantagens e desvantagens (as facilidades e dificuldades encontradas) no uso da ferramenta.
 
+| Ferramenta de IA | Vantagens (facilidades) | Desvantagens (dificuldades) |
+|---|---|---|
+| **Gemini** | Auxiliou na elaboração de ideias, revisão ortográfica, refinamento textual e levantamento inicial de hipóteses sobre os perfis de usuários. | As informações geradas precisaram ser revisadas e validadas com dados reais para evitar inconsistências. |
+| **Gemini Notebook** | Facilitou a organização de documentos, análise de fontes, estruturação de tabelas e alinhamento dos textos com a literatura de IHC. | Dependia da qualidade das fontes fornecidas e exigia conferência das referências e informações apresentadas. |
+| **ChatGPT** | Ajudou na organização de conteúdo, formatação Markdown, elaboração de tabelas, revisão textual e estruturação de diagramas. | Exigiu revisão humana para corrigir possíveis erros, validar os diagramas e manter a fidelidade das análises. |
+| **Claude** | Auxiliou na redação, organização de tabelas, formatação de documentos e estruturação de partes dos planejamentos de avaliação. | Foi necessário conferir as informações geradas, especialmente a fidelidade às referências bibliográficas e aos requisitos do projeto. |
+
+
 
 
 
