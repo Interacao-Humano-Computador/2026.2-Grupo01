@@ -144,7 +144,22 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 
 
 ## Uma tabela sintetizando quais técnicas foram utilizadas na execução do projeto com o(s) nome(s) do(s) participantes(s) do grupo usou/usaram cada uma das técnicas;
-
+ 
+| Técnica | Etapa | Integrantes do grupo | Onde está |
+| --- | :---: | --- | --- |
+| Análise de documentos | 2 | Evellyn Rocha | [Perfil de usuário do grupo](./analise_de_requisitos/perfil_usuario_grupo.md) |
+| Entrevista | 2 | Evellyn Rocha, João Paulo, Lucas Sales, Rayca Santos | [Entrevistas](./Entrevistas/entrevistas.md) |
+| Grupo de foco | 2 | Lucas Sales | [Coleta de dados](./analise_de_requisitos/coleta_de_dados.md) |
+| Personas e cenários | 2 | Evellyn Rocha, João Paulo, Lucas Sales, Luccas Rodrigues | [Personas](./analise_de_requisitos/personas.md), [Cenários](./analise_de_requisitos/cenarios.md) |
+| HTA (análise hierárquica de tarefas) | 2 e 4 | Evellyn Rocha, João Paulo | [HTA de João Paulo](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md) |
+| CTT (árvore de tarefas concorrentes) | 2 | Evellyn Rocha, João Paulo | [CTT de João Paulo](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/ctt.md) |
+| Storyboard | 4 e 5 | Evellyn Rocha, João Paulo | [Relato de João Paulo](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/relato_storyboard_joao_paulo.md) |
+| Protótipo de papel, com think aloud | 5 | Evellyn Rocha, João Paulo | [Relato de João Paulo](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/resultados_prototipo_papel_joao.md) |
+| Teste de usabilidade com protótipo de alta fidelidade | 6 e 7 | Evellyn Rocha, João Paulo, Lucas Sales | [Relato de João Paulo](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/relato_alta_fidelidade_joao_paulo.md) |
+| Inspeção com lista de verificação | 3 a 7 | João Paulo, Lucas Sales | [Listas de verificação](./inspecoes/inspecao.md) |
+ 
+Os nomes seguem os registros do repositório. Cada integrante confere a sua linha.
+ 
 
 
 ## Tabela de relação artefatos e atividades realizados por integrante.
