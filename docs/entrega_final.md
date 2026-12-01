@@ -143,23 +143,6 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 | Protótipo de papel (papel, caneta e recortes) | Teste de baixa fidelidade com usuários                    |      5      | [Relato do protótipo de papel](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md) |
 
 
-## Uma tabela sintetizando quais técnicas foram utilizadas na execução do projeto com o(s) nome(s) do(s) participantes(s) do grupo usou/usaram cada uma das técnicas;
- 
-| Técnica | Etapa | Integrantes do grupo | Onde está |
-| --- | :---: | --- | --- |
-| Análise de documentos | 2 | Evellyn Rocha | [Perfil de usuário do grupo](./analise_de_requisitos/perfil_usuario_grupo.md) |
-| Entrevista | 2 | Evellyn Rocha, João Paulo, Lucas Sales, Rayca Santos | [Entrevistas](./Entrevistas/entrevistas.md) |
-| Grupo de foco | 2 | Lucas Sales | [Coleta de dados](./analise_de_requisitos/coleta_de_dados.md) |
-| Personas e cenários | 2 | Evellyn Rocha, João Paulo, Lucas Sales, Luccas Rodrigues | [Personas](./analise_de_requisitos/personas.md), [Cenários](./analise_de_requisitos/cenarios.md) |
-| HTA (análise hierárquica de tarefas) | 2 e 4 | Evellyn Rocha, João Paulo | [HTA de João Paulo](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md) |
-| CTT (árvore de tarefas concorrentes) | 2 | Evellyn Rocha, João Paulo | [CTT de João Paulo](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/ctt.md) |
-| Storyboard | 4 e 5 | Evellyn Rocha, João Paulo | [Relato de João Paulo](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/relato_storyboard_joao_paulo.md) |
-| Protótipo de papel, com think aloud | 5 | Evellyn Rocha, João Paulo | [Relato de João Paulo](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/resultados_prototipo_papel_joao.md) |
-| Teste de usabilidade com protótipo de alta fidelidade | 6 e 7 | Evellyn Rocha, João Paulo, Lucas Sales | [Relato de João Paulo](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/relato_alta_fidelidade_joao_paulo.md) |
-| Inspeção com lista de verificação | 3 a 7 | João Paulo, Lucas Sales | [Listas de verificação](./inspecoes/inspecao.md) |
- 
-Os nomes seguem os registros do repositório. Cada integrante confere a sua linha.
- 
 
 
 ## Tabela de relação artefatos e atividades realizados por integrante.
@@ -243,6 +226,7 @@ Os nomes seguem os registros do repositório. Cada integrante confere a sua linh
 | Item | Lucas Sales | Evellyn Rocha | João Paulo |
 | --- | :---: | :---: | :---: |
 | **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
+| Cronograma | | [1](./planejamento/cronograma/cronograma_planejado.md) | |
 | Execução da Avaliação do Storyboard | [1](./design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultados_storyboard.md#32-storyboard-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultado_story_eve.md) | |
 | Avaliação da Análise de Tarefas | [1](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/relato_resultados_analise_tarefas.md#relato-dos-resultados-comunicacao-com-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultadohta_eve.md) | |
 | Planejamento da Avaliação do Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/planeja_prototipopapel_eve.md) | |
@@ -250,23 +234,22 @@ Os nomes seguem os registros do repositório. Cada integrante confere a sua linh
 | Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md#criacao-do-prototipo-de-papel) | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/resultados_papel_eve.md) | |
 | Verificação do grupo (inclui planejamento da verificação) | 0 | | [1](./inspecoes/lista-verificacao-etapa6.md) |
 | Verificação do grupo + 1 | 0 | | |
-| **Total de documentos criados:** | 5 | 5 | 1 |
-| **Total de documentos revisados:** | 0 |8 | 2 |
-
+| **Total de documentos criados:** | 5 | 6 | 1 |
+| **Total de documentos revisados:** | 0 | | 2 |
 ### Etapa 7
 
-| Item                                                                  |                                                                                   Lucas Sales                                                                                   |                                   Evellyn Rocha                                   |                                           João Paulo                                            |
-| --------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------: |
-| **Funcionalidade**                                                    |                                                         Mensagem de voz, com transcrição e opção de visualização única                                                          |         Aproveitamento de Estudos e Dispensa de Componentes Curriculares          |                        Agendamento de reunião com o coordenador do curso                        |
-| Atas e apresentações                                                  |                                                                                        0                                                                                        |                                                                                   |                                     [1](./atas/reunioes.md)                                     |
-| Cronograma                                                            |                                         [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md/#5-cronograma)                                         |                                                                                   |                     [1](./planejamento/cronograma/cronograma_planejado.md)                      |
-| Planejamento do  Protótipo de Alta Fidelidade                         |      [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md/#objetivos-da-avaliacao-do-prototipo-de-alta-fidelidade-comunicacao-entre-usuarios)       |   [1](./design_avaliacao_desenvolvimento/nivel_3/Relato_resultados_Evellyn.md)    |                                                                                                 |
-| Planejamento do relato dos Resultados do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md/#planejamento-do-relato-dos-resultados-comunicacao-com-usuarios-lucas-sales) |   [1](./design_avaliacao_desenvolvimento/nivel_3/Relato_resultados_Evellyn.md)    |                                                                                                 |
-| Relato dos Resultados do Protótipo de Alta Fidelidade                 |                                                [1](./design_avaliacao_desenvolvimento/nivel_3/lucas_sales/relato_resultados.md)                                                 |   [1](./design_avaliacao_desenvolvimento/nivel_3/Relato_resultados_Evellyn.md)    | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/relato_alta_fidelidade_joao_paulo.md) |
-| Verificação do grupo (inclui planejamento da verificação)             |                                                                                        0                                                                                        | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_7/verificacao_etapa_7.md) |                                                                                                 |
-| Verificação do grupo + 1                                              |                                                                                        0                                                                                        |                                                                                   |                                                                                                 |
-| **Total de documentos criados:**                                      |                                                                                        4                                                                                        |                                                                                   |                                                3                                                |
-| **Total de documentos revisados:**                                    |                                                                                        0                                                                                        |                                                                                   |                                                3                                                |
+| Item | Lucas Sales | Evellyn Rocha | João Paulo |
+| --- | :---: | :---: | :---: |
+| **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
+| Atas e apresentações | 0 | | [1](./atas/reunioes.md) |
+| Cronograma | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#5-cronograma) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#5-cronograma) | [1](./planejamento/cronograma/cronograma_planejado.md) |
+| Planejamento do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#objetivos-da-avaliacao-do-prototipo-de-alta-fidelidade-comunicacao-entre-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md) | |
+| Planejamento do relato dos Resultados do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md#planejamento-do-relato-dos-resultados-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md) | |
+| Relato dos Resultados do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/lucas_sales/relato_resultados.md) | [1](./design_avaliacao_desenvolvimento/nivel_3/Relato_resultados_Evellyn.md) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/relato_alta_fidelidade_joao_paulo.md) |
+| Verificação do grupo (inclui planejamento da verificação) | 0 | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_7/verificacao_etapa_7.md) | |
+| Verificação do grupo + 1 | 0 | | |
+| **Total de documentos criados:** | 4 | 5 | 3 |
+| **Total de documentos revisados:** | 0 | | 3 |
 
 ### Etapa 8
 
@@ -296,25 +279,6 @@ Os nomes seguem os registros do repositório. Cada integrante confere a sua linh
 | **Total de documentos criados:**                   |                                                     5                                                     |                                                                  |                                                                                                                         |
 | **Total de documentos revisados:**                 |                                                     0                                                     |                                                                  |                                                                                                                         |
 
-
-## Uma tabela sintetizando as avaliações dos protótipos com entrevistadores e o número de participantes com os nomes do participantes do grupo que participaram da avaliação;
-
-| Artefato                                                                                  |   Entrevistadores   | Número de participantes |      Participantes do grupo      |
-| ----------------------------------------------------------------------------------------- | :-----------------: | :---------------------: | :------------------------------: |
-| [Perfil de usuário - Técnica de elicitação - Entrevista](https://youtu.be/F5vE9L48dOA)    | Lucas Sales Ribeiro |            1            |       Lucas Sales Ribeiro        |
-| [Perfil de usuário - Técnica de elicitação - Grupo de foco](https://youtu.be/r6WI7RXCuH4) | Lucas Sales Ribeiro |            3            |       Lucas Sales Ribeiro        |
-| [HTA](https://youtu.be/JlWh0enZWTM)                                                       | Lucas Sales Ribeiro |            1            |       Lucas Sales Ribeiro        |
-| [Storyboard](https://youtu.be/JlWh0enZWTM)                                                | Lucas Sales Ribeiro |            1            |       Lucas Sales Ribeiro        |
-| [Protótipo de Papel](https://youtu.be/1huioQh2BaA)                                        | Lucas Sales Ribeiro |            1            | Lucas Sales Ribeiro e João Paulo |
-| [Protótipo de Alta Fidelidade - sessão 1](https://youtu.be/paTQ3ld71bw)                   | Lucas Sales Ribeiro |            1            |       Lucas Sales Ribeiro        |
-| [Protótipo de Alta Fidelidade - sessão 2](https://youtu.be/Z6JvDPy-4v4)                   | Lucas Sales Ribeiro |            1            |       Lucas Sales Ribeiro        |
-| [Protótipo de Alta Fidelidade - sessão 3](https://youtu.be/SjRPN0pwb2k)                   | Lucas Sales Ribeiro |            1            |       Lucas Sales Ribeiro        |
-| [HTA](https://youtu.be/w-9FIzXFeLQ) | João Paulo da Silva Pereira | 1 | João Paulo da Silva Pereira |
-| [Storyboard](https://youtu.be/WuMsJ7XuEXo) | João Paulo da Silva Pereira | 1 | João Paulo da Silva Pereira |
-| [Protótipo de Papel](https://youtu.be/BYcVsZbYZR0) | João Paulo da Silva Pereira | 1 | João Paulo da Silva Pereira e Evellyn de Sousa Rocha |
-| [Protótipo de Alta Fidelidade - sessão 1](https://youtu.be/1tqsTU8mZqk) | João Paulo da Silva Pereira | 1 | João Paulo da Silva Pereira |
-| [Protótipo de Alta Fidelidade - sessão 2](https://youtu.be/nZUtAAEzQXs) | João Paulo da Silva Pereira | 1 | João Paulo da Silva Pereira |
-| [Protótipo de Alta Fidelidade - sessão 3](https://youtu.be/meAwtltAatg) | João Paulo da Silva Pereira | 1 | João Paulo da Silva Pereira |
 
 
 ## Uma tabela sintetizando os vídeos das verificações, reuniões e das apresentações de cada etapa com o(s) nome(s) do(s) participantes(s) do grupo que participaram das gravações) (veja exemplo tabela 1);
@@ -354,16 +318,21 @@ Os nomes seguem os registros do repositório. Cada integrante confere a sua linh
 2. Conduzir as sessões com usuários exige dominar os papéis de moderador, observador e simulador e manter a mesma orientação em todas as sessões. Em uma das sessões de alta fidelidade, por exemplo, o moderador deixou a escolha livre entre "coordenador ou professor", e isso diferiu das demais.
 3. A amostra pequena, só de estudantes que já usam o Teams, limita o quanto os resultados valem para quem nunca usou a plataforma.
 
+### Evellyn de Sousa Rocha
+
+- **Facilidades:**
+
+1. A partir da elaboração das personas e dos cenários, consegui compreender melhor a proposta do projeto e a importância de cada artefato para as etapas seguintes.
+2. Durante os níveis de design, avaliação e desenvolvimento, tornou-se mais fácil entender o que deveria ser realizado, principalmente por conseguir relacionar os conteúdos teóricos com a aplicação prática no projeto.
+3. A elaboração dos protótipos de papel e de alta fidelidade facilitou a visualização das soluções propostas e a compreensão das necessidades dos usuários, tornando o desenvolvimento das atividades mais intuitivo.
+
+- **Dificuldades:**
+
+1. Durante as primeiras etapas da disciplina, tive dificuldade em compreender o que era solicitado em cada entrega, o que gerou dúvidas sobre como elaborar os artefatos e atender aos requisitos esperados.
+2. A falta de experiência com projetos de IHC dificultou inicialmente a aplicação dos conceitos teóricos na prática, principalmente por não compreender completamente a relação entre os diferentes artefatos e etapas do projeto.
+3. A compreensão tardia da dinâmica da disciplina dificultou a organização das atividades, pois, além de desenvolver as novas entregas, foi necessário revisitar e corrigir artefatos anteriores conforme adquiria uma melhor compreensão dos métodos utilizados.
 
 ## Uma tabela sintetizando as ferramentas de IA Generativa apresentando as vantagens e desvantagens (as facilidades e dificuldades encontradas) no uso da ferramenta.
-
-| Ferramenta de IA | Vantagens (facilidades) | Desvantagens (dificuldades) |
-|---|---|---|
-| **Gemini** | Auxiliou na elaboração de ideias, revisão ortográfica, refinamento textual e levantamento inicial de hipóteses sobre os perfis de usuários. | As informações geradas precisaram ser revisadas e validadas com dados reais para evitar inconsistências. |
-| **Gemini Notebook** | Facilitou a organização de documentos, análise de fontes, estruturação de tabelas e alinhamento dos textos com a literatura de IHC. | Dependia da qualidade das fontes fornecidas e exigia conferência das referências e informações apresentadas. |
-| **ChatGPT** | Ajudou na organização de conteúdo, formatação Markdown, elaboração de tabelas, revisão textual e estruturação de diagramas. | Exigiu revisão humana para corrigir possíveis erros, validar os diagramas e manter a fidelidade das análises. |
-| **Claude** | Auxiliou na redação, organização de tabelas, formatação de documentos e estruturação de partes dos planejamentos de avaliação. | Foi necessário conferir as informações geradas, especialmente a fidelidade às referências bibliográficas e aos requisitos do projeto. |
-
 
 
 
@@ -371,4 +340,5 @@ Os nomes seguem os registros do repositório. Cada integrante confere a sua linh
 ## Histórico de versão
 | Versão | Data       | Descrição          | Autor(es)   | Revisor(es) |
 | ------ | ---------- | ------------------ | ----------- | ----------- |
-| `1.0`  | 30/11/2026 | Criação da página. | Lucas Sales |             |
+| `1.0`  | 30/11/2026 | Criação da página. | Lucas Sales |     Evellyn Rocha        |
+| `2.0`  | 30/11/2026 | adição de tabelas  | Evellyn Rocha | 
