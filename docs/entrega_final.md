@@ -2,8 +2,9 @@
 | Data       | Contribuição                                                                                                  | Autor(es)   | Revisor(es) |
 | ---------- | ------------------------------------------------------------------------------------------------------------- | ----------- | ----------- |
 | 30/11/2026 | Criação da página                                                                                             | Lucas Sales | Evellyn Rocha  |
-| 30/11/2026 | Seções: Site selecionado, ciclo de vida, tabela de artefatos e atividades, tabela de avaliações e entrevistas | Lucas Sales | A definir   |
-| 30/11/2026 | Adição de artefatos como hiperlink | Evellyn Rocha | A definir   |
+| 30/11/2026 | Seções: Site selecionado, ciclo de vida, tabela de artefatos e atividades, tabela de avaliações e entrevistas | Lucas Sales | João Paulo   |
+| 30/11/2026 | Adição de artefatos como hiperlink | Evellyn Rocha | Lucas Sales   |
+| 01/12/2026 | Preenchimento das seções de planejamento, execução, resultados, ferramentas, facilidades e dificuldades e IA generativa, e dos artefatos por integrante (Etapas 1 a 8) | João Paulo | Evellyn   |
 
 ## Site selecionado para o projeto (justificativa: o motivo da escolha e os aspectos selecionados para trabalhar no projeto);
 
@@ -109,6 +110,67 @@ Em cada etapa o grupo gravou um vídeo de apresentação, publicou o conteúdo n
 
 ## A execução do projeto (de cada etapa do ciclo de vida);
 
+Esta seção conta o que foi feito em cada etapa do ciclo de vida (Engenharia de Usabilidade de Mayhew), com os artefatos que a registram. As datas estão no [cronograma em tabela](#cronograma-em-tabela-com-datas) e a autoria de cada artefato está nas [tabelas por integrante](#tabela-de-relacao-artefatos-e-atividades-realizados-por-integrante).
+
+### Etapa 1 — Planejamento geral e escolha do site
+
+- **O que foi feito:** o grupo escolheu o [processo de design](./planejamento/processo_de_design.md) (Mayhew), listou as [ferramentas](./planejamento/ferramentas.md), montou o [cronograma](./planejamento/cronograma/cronograma_planejado.md), a wiki e o mapa de disponibilidade, e registrou as reuniões em [atas](./atas/reunioes.md).
+- **Escolha do site:** a busca por sites governamentais com funcionalidades e problemas de IHC suficientes para o grupo foi difícil. O grupo passou a procurar sistemas de código aberto, começou pelo OpenLibrary, sugeriu o Oppia e, depois da Entrega 1, trocou para o **Microsoft Teams**, porque era difícil achar usuários do sistema anterior (ver [site escolhido](./planejamento/site_escolhido.md)).
+- **Avaliação de sites:** foram avaliados 6 sites, cada um com planejamento e relato em PDF, reunidos em [sites avaliados](./planejamento/sites_avaliados.md).
+- **Verificação:** [lista da Etapa 1](./inspecoes/listas_de_verificacao/verificacao_etapa_1/verificacao_etapa_1.md).
+
+### Etapa 2 — Perfil de usuário e análise de tarefas
+
+- **Concepção ética e elicitação:** o grupo elaborou o TCLE e fez entrevistas com usuários do Teams, que aparecem só por letra. Os roteiros e registros estão em [entrevistas](./Entrevistas/entrevistas.md) e no [registro de entrevistas](./Entrevistas/entrevista_joao.md).
+- **Perfil de usuário:** a partir das entrevistas e de documentos, o grupo definiu os atributos e sintetizou os perfis em [perfil do usuário](./analise_de_requisitos/perfil_usuario_grupo.md), delimitando o foco por funcionalidade (aproveitamento de estudos, agendamento com o coordenador e gravação de áudio no chat).
+- **Personas e cenários:** [personas](./analise_de_requisitos/personas.md) e [cenários](./analise_de_requisitos/cenarios.md), com cenários adaptados à funcionalidade de cada integrante.
+- **Análise de tarefas:** [HTA](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md) e [CTT](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/ctt.md) de cada funcionalidade.
+- **Como foi na prática:** a etapa atrasou e foi comprimida (ver [planejado e executado](#planejado-e-executado-principais-diferencas)); as atividades previstas para um ou dois integrantes foram feitas por todo o grupo.
+- **Verificação:** [lista da Etapa 2](./inspecoes/listas_de_verificacao/verificacao_etapa_2/verificacao_etapa_2.md).
+
+### Etapa 3 — Requisitos de design
+
+- **O que foi feito:** o grupo descreveu o contexto de uso e as características físicas e lógicas do Teams (videoconferências, chat, equipes e canais, arquivos, calendário e agendamento) em [características gerais](./analise_de_requisitos/caracteristicas_gerais.md), definiu os [princípios gerais de design](./analise_de_requisitos/principios_gerais.md), escolheu as [metas de usabilidade](./analise_de_requisitos/metas_usabilidade.md) (metas da avaliação e metas do reprojeto, com indicadores e faixas de valores) e montou o [guia de estilo](./analise_de_requisitos/guia_estilo.md), com o estilo atual do Teams e o guia visual do redesenho (tipografia, cores, janelas e grids).
+- **Período:** 05 e 06/10/2026.
+- **Verificação:** [lista da Etapa 3](./inspecoes/listas_de_verificacao/verificacao_etapa_3/verificacao_etapa_3.md).
+
+### Etapa 4 — Planejamento das avaliações de baixa fidelidade
+
+- **Storyboard e análise de tarefas:** o grupo planejou as avaliações com o DECIDE, em [planejamento DECIDE](./planejamento/planejamento_avaliacao_decide.md), [planejamento do storyboard](./planejamento/storyboard/planejamento_avaliacao_storyboard.md) e, por integrante, os planejamentos de [storyboard](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/planejamento_storyboard_joao_paulo.md) e de [análise de tarefas](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/planejamento_analise_tarefas_joao_paulo.md). Também planejou o [relato dos resultados](./planejamento/planejamento_relato_resultados.md).
+- **Storyboards:** cada integrante desenhou o storyboard da sua funcionalidade, para mostrar a tarefa a usuários.
+- **Período:** 13 a 22/10/2026.
+- **Verificação:** [lista da Etapa 4](./inspecoes/listas_de_verificacao/verificacao_etapa_4/verificacao_etapa_4.md).
+
+### Etapa 5 — Execução das avaliações e protótipo de papel
+
+- **Avaliações de nível 1:** as sessões de storyboard e de análise de tarefas ocorreram em 15 e 16/10 e em 23/10, com os relatos em [storyboard](./design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultados_storyboard.md) e [análise de tarefas](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/relato_resultados_analise_tarefas.md) (individuais em [storyboard](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/relato_storyboard_joao_paulo.md) e [análise de tarefas](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/relato_analise_tarefas_joao_paulo.md)).
+- **Protótipo de papel:** com base nos problemas encontrados, cada integrante fez o protótipo de papel da sua funcionalidade. O planejamento está em [planejamento do protótipo de papel](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md) e o [relato dos resultados](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md) foi feito entre 31/10 e 03/11.
+- **Período:** 20/10 a 03/11/2026.
+- **Verificação:** [lista da Etapa 5](./inspecoes/listas_de_verificacao/verificacao_etapa_5/verificacao_etapa_5.md).
+
+### Etapa 6 — Planejamento da alta fidelidade
+
+- **O que foi feito:** o grupo planejou o [teste de usabilidade](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md) do protótipo de alta fidelidade e o [relato dos resultados](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md), e cada integrante preparou o seu protótipo no Figma, com as correções vindas do protótipo de papel (por exemplo, o [planejamento do agendamento](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/planejamento_teste_usabilidade_joao_paulo.md)).
+- **Período:** 31/10 a 08/11/2026.
+- **Verificação:** [lista da Etapa 6](./inspecoes/lista-verificacao-etapa6.md).
+
+### Etapa 7 — Relato da alta fidelidade
+
+- **Testes:** em 11/11 houve o piloto e em 12/11 as sessões com os participantes, gravadas com consentimento verbal e identificadas só por letra. O relato foi escrito em 14/11, com os resultados do grupo em [resultados do teste de usabilidade](./design_avaliacao_desenvolvimento/nivel_3/resultados_teste_usabilidade.md) e os individuais em [agendamento](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/relato_alta_fidelidade_joao_paulo.md), [aproveitamento de estudos](./design_avaliacao_desenvolvimento/nivel_3/Relato_resultados_Evellyn.md) e [áudio no chat](./design_avaliacao_desenvolvimento/nivel_3/lucas_sales/relato_resultados.md).
+- **Resultado no agendamento:** 3 participantes, 2 problemas (horário e duração; participante errado), 7 validações e 1 sugestão. Os problemas do protótipo de papel não se repetiram.
+- **Período:** 11/11 a 14/11/2026.
+- **Verificação:** [lista da Etapa 7](./inspecoes/listas_de_verificacao/verificacao_etapa_7/verificacao_etapa_7.md).
+
+### Etapa 8 — Verificação e validação e entrega final
+
+- **O que foi feito:** a partir de 22/11, os integrantes verificaram e validaram os artefatos das etapas anteriores com as listas de verificação (22 a 24/11), gravaram a V&V em vídeo e montaram esta página de entrega final.
+- **Referência:** [inspeção](./inspecoes/inspecao.md).
+
+### Como a execução se comparou ao plano
+
+- A **troca do site** (Oppia para Microsoft Teams), depois da Entrega 1, foi a principal mudança de rota do projeto.
+- A **Etapa 2** foi a que mais atrasou: concepção ética, elicitação e análise de tarefas foram feitas depois do previsto.
+- Em todas as avaliações com usuários, a **ordem baixa fidelidade, papel e alta fidelidade** permitiu corrigir os problemas antes do protótipo final.
 
 ## O(s) resultado(s) alcançado(s) com a execução do projeto (em relação ao objetivo do projeto).
 
@@ -145,6 +207,28 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 
 
 
+## Uma tabela sintetizando quais técnicas foram utilizadas na execução do projeto com o(s) nome(s) do(s) participantes(s) do grupo que usou/usaram cada uma das técnicas;
+
+<p align="center"><b>Tabela:</b> Técnicas utilizadas na execução do projeto e participantes</p>
+
+| Técnica | Para que foi usada | Etapa | Quem usou | Onde está |
+| --- | --- | :---: | --- | --- |
+| Entrevista (elicitação de requisitos) | Conhecer os usuários do Teams e suas tarefas | 2 | Lucas Sales, Evellyn Rocha e João Paulo | [Entrevistas](./Entrevistas/entrevistas.md) |
+| Perfil de usuário | Definir os atributos e sintetizar os perfis | 2 | Lucas Sales, Evellyn Rocha e João Paulo | [Perfil do usuário](./analise_de_requisitos/perfil_usuario_grupo.md) |
+| Personas e cenários | Representar usuários típicos e situações de uso | 2 | Lucas Sales, Evellyn Rocha e João Paulo | [Personas](./analise_de_requisitos/personas.md), [Cenários](./analise_de_requisitos/cenarios.md) |
+| HTA (Análise Hierárquica de Tarefas) | Decompor as tarefas de cada funcionalidade | 2 e 4 | Lucas Sales, Evellyn Rocha e João Paulo | [HTA](./analise_de_requisitos/analise_de_tarefas/hta.md) |
+| CTT / GOMS | Modelar as tarefas e os tempos de execução | 2 | Lucas Sales, Evellyn Rocha e João Paulo | [CTT](./analise_de_requisitos/analise_de_tarefas/ctt.md) |
+| Metas de usabilidade e princípios de design | Definir o que o reprojeto deve alcançar | 3 | Lucas Sales, Evellyn Rocha e João Paulo | [Metas](./analise_de_requisitos/metas_usabilidade.md), [Princípios](./analise_de_requisitos/principios_gerais.md) |
+| Guia de estilo | Padronizar tipografia, cores, janelas e grids do redesenho | 3 | Lucas Sales, Evellyn Rocha e João Paulo | [Guia de estilo](./analise_de_requisitos/guia_estilo.md) |
+| DECIDE | Planejar as avaliações com usuários | 4, 5, 6 e 7 | Lucas Sales, Evellyn Rocha e João Paulo | [Planejamento DECIDE](./planejamento/planejamento_avaliacao_decide.md) |
+| Storyboard | Avaliar a tarefa em baixa fidelidade com usuários | 4 e 5 | Lucas Sales, Evellyn Rocha e João Paulo | [Relato do storyboard](./design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultados_storyboard.md) |
+| Avaliação da análise de tarefas | Avaliar com usuários o fluxo das tarefas | 4 e 5 | Lucas Sales, Evellyn Rocha e João Paulo | [Relato da análise de tarefas](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/relato_resultados_analise_tarefas.md) |
+| Protótipo de papel | Testar a interface com usuários em baixa fidelidade | 5 | Lucas Sales, Evellyn Rocha e João Paulo | [Resultados do protótipo de papel](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md) |
+| Teste de usabilidade (protótipo de alta fidelidade, com *Think-Aloud*) | Avaliar o protótipo no Figma com usuários | 6 e 7 | Lucas Sales, Evellyn Rocha e João Paulo | [Resultados do teste de usabilidade](./design_avaliacao_desenvolvimento/nivel_3/resultados_teste_usabilidade.md) |
+| Listas de verificação (inspeção) | Verificar os artefatos de cada etapa | 1 a 8 | Lucas Sales, Evellyn Rocha e João Paulo | [Inspeção](./inspecoes/inspecao.md) |
+
+<p align="center"><em>Fonte: Autores (2026), com base nas <a href="#tabela-de-relacao-artefatos-e-atividades-realizados-por-integrante">tabelas de artefatos por integrante</a>.</em></p>
+
 ## Tabela de relação artefatos e atividades realizados por integrante.
 
 ### Etapa 1
@@ -152,10 +236,10 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 | Item | Lucas Sales | Evellyn Rocha | João Paulo |
 | --- | :---: | :---: | :---: |
 | **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
-| Sites avaliados | [1](./planejamento/sites_avaliados.md#21-camara-municipal-de-serra-da-saudade-mg) | [1](./planejamento/sites_avaliados.md#23-sedes-df-secretaria-de-desenvolvimento-social) | [1](./planejamento/sites_avaliados.md) |
+| Sites avaliados | [1](./planejamento/sites_avaliados.md#21-camara-municipal-de-serra-da-saudade-mg) | [1](./planejamento/sites_avaliados.md#23-sedes-df-secretaria-de-desenvolvimento-social) | [1](./planejamento/sites_avaliados.md) [2](./planejamento/planejamentos/planejamento_portal_de_servicos_do_governo_federal.pdf) [3](./planejamento/avaliacoes/avaliacao_portal_de_servicos_do_governo_federal.pdf) |
 | Processo de design | [1](./planejamento/processo_de_design.md) | [1](./planejamento/processo_de_design.md) | [1](./planejamento/processo_de_design.md) |
-| **Total de documentos criados:** | 2 | 2 | 2 |
-| **Total de documentos revisados:** | 0 | | 1 |
+| **Total de documentos criados:** | 2 | 2 | 4 |
+| **Total de documentos revisados:** | 0 |  | 2 |
 
 
 ### Etapa 2
@@ -172,8 +256,8 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 | Perfil de Usuário - Técnica de Elicitação |                                [2](./analise_de_requisitos/coleta_de_dados.md)                                |     [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Coleta_evellyn.md)     | [1](./Entrevistas/entrevistas.md) [2](./Entrevistas/entrevista_joao.md) |
 | Cenários                                  |                       [1](./analise_de_requisitos/cenarios.md/#33-perfil-3-funcionario)                       |    [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Cenários_evellyn.md)    |                [1](./analise_de_requisitos/cenarios.md)                 |
 | Personas                                  |                    [1](./analise_de_requisitos/personas.md/#persona-primaria-marina-alves)                    |    [1](./analise_de_requisitos/analise_de_tarefas/Evellyn%20Rocha/Personas_evellyn.md)    |                [1](./analise_de_requisitos/personas.md)                 |
-| Verificação do grupo                      |                                                       0                                                       |                                                                                           |                                                                         |
-| Verificação do grupo + 1                  |                                                       0                                                       |                                                                                           |                                                                         |
+| Verificação do grupo | 0 |  | 0 |
+| Verificação do grupo + 1 | 0 |  | 0 |
 | **Total de documentos elaborados:**       |                                                       9                                                       |                                      **7 **                                      |                                    8                                    |
 
 ### Etapa 3
@@ -187,7 +271,7 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 | Guia de Estilo | [1](./analise_de_requisitos/guia_estilo.md) | [1](./analise_de_requisitos/guia_estilo.md) | [1](./analise_de_requisitos/guia_estilo.md) |
 | Metas de Usabilidade | [1](./analise_de_requisitos/metas_usabilidade.md) | [2 revisões](./analise_de_requisitos/metas_usabilidade.md) | [1](./analise_de_requisitos/metas_usabilidade.md) |
 | Verificação do grupo | 0 | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_3/verificacao_etapa_3.md) | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_3/verificacao_etapa_3.md) |
-| Verificação do grupo + 1 | 0 | | |
+| Verificação do grupo + 1 | 0 |  | 0 |
 | **Total de Participação nos documentos criados:** | 3 | 6 | 6 |
 | **Total de documentos elaborados:** | 3 | 5 | 6 |
 
@@ -196,14 +280,14 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 | Item | Lucas Sales | Evellyn Rocha | João Paulo |
 | --- | :---: | :---: | :---: |
 | **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
-| Planejamento da avaliação do Storyboard | [1](./planejamento/storyboard/planejamento_avaliacao_storyboard.md#3-d-determinar-os-objetivos-da-avaliacao) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaostory_eve.md) | [1](./planejamento/storyboard/planejamento_avaliacao_storyboard.md) [2](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/planejamento_storyboard_joao_paulo.md) |
-| Planejamento Resultado da avaliação do Storyboard | 0 | | |
-| Storyboards | [1](./design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultados_storyboard.md#32-storyboard-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultado_story_eve.md) | [1](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/storyboardjoao.png) |
-| Planejamento da avaliação da análise de tarefas | 0 | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaohta_eve.md) | [1](./planejamento/planejamento_avaliacao_decide.md) [2](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/planejamento_analise_tarefas_joao_paulo.md) |
-| HTA | [1](./analise_de_requisitos/analise_de_tarefas/hta.md#31-comunicação-entre-usuários) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultadohta_eve.md) | [1](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md) |
-| Verificação do grupo (inclui planejamento da verificação) | 0 | | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_4/verificacao_etapa_4.md) |
-| Verificação do grupo + 1 | 0 | | |
-| **Total de documentos criados:** | 3 | 4 | 7 |
+| Planejamento da avaliação do Storyboard | [1](./planejamento/storyboard/planejamento_avaliacao_storyboard.md#3-d-determinar-os-objetivos-da-avaliacao) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaostory_eve.md) | [1](./planejamento/storyboard/planejamento_avaliacao_storyboard.md) [2](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/planejamento_storyboard_joao_paulo.md) [3](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaostory_eve.md) |
+| Planejamento Resultado da avaliação do Storyboard | 0 |  | [1](./planejamento/storyboard/planejamento_relato_resultados_storyboard.md) [2](./planejamento/planejamento_relato_resultados.md) |
+| Storyboards | [1](./design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultados_storyboard.md#32-storyboard-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultado_story_eve.md) | [1](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/storyboardjoao.png) [2](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/storyboard_novo_participante.png) |
+| Planejamento da avaliação da análise de tarefas | 0 | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaohta_eve.md) | [1](./planejamento/planejamento_avaliacao_decide.md) [2](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/planejamento_analise_tarefas_joao_paulo.md) [3](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/planejamento_relato_analise_tarefas_joao_paulo.md) [4](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/planejamento_avaliacaohta_eve.md) |
+| HTA | [1](./analise_de_requisitos/analise_de_tarefas/hta.md#31-comunicação-entre-usuários) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultadohta_eve.md) | [1](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md) [2](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/hta-estudante-agendamento.png) |
+| Verificação do grupo (inclui planejamento da verificação) | 0 |  | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_4/verificacao_etapa_4.md) |
+| Verificação do grupo + 1 | 0 |  | 0 |
+| **Total de documentos criados:** | 3 | 4 | 14 |
 | **Total de documentos revisados:** | 0 | 5 | 1 |
 
 ### Etapa 5
@@ -215,25 +299,25 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 | Avaliação da Análise de Tarefas | [1](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/relato_resultados_analise_tarefas.md#relato-dos-resultados-comunicacao-com-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultadohta_eve.md) | [1](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/Joao_Paulo/relato_analise_tarefas_joao_paulo.md) [2](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/relato_resultados_analise_tarefas.md) |
 | Planejamento da Avaliação do Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/planeja_prototipopapel_eve.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md) [2](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/planejamento_prototipo_papel_joao_paulo.md) |
 | Planejamento do Relato do Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_relato_prototipo_papel.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_relato_prototipo_papel.md#planejamento-do-relato-dos-resultado-evellyn) | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_relato_prototipo_papel.md) [2](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/planejamento_relato_prototipo_papel_joao_paulo.md) |
-| Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md#criacao-do-prototipo-de-papel) | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/resultados_papel_eve.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/resultados_prototipo_papel_joao.md) [2](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md) |
-| Verificação do grupo (inclui planejamento da verificação) | 0 | | |
-| Verificação do grupo + 1 | 0 | | |
-| **Total de documentos criados:** | 5 | 5 | 10 |
-| **Total de documentos revisados:** | 0 |8 | 5 |
+| Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md#criacao-do-prototipo-de-papel) | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/resultados_papel_eve.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/resultados_prototipo_papel_joao.md) [2](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md) [3](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/prototipo_papel_agendamento.jpg) [4](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/papel_calendario.jpg) [5](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/papel_nova_reuniao.jpg) [6](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/papel_conversa.jpg) [7](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/papel_status.jpg) |
+| Verificação do grupo (inclui planejamento da verificação) | 0 |  | 0 |
+| Verificação do grupo + 1 | 0 |  | 0 |
+| **Total de documentos criados:** | 5 | 5 | 15 |
+| **Total de documentos revisados:** | 0 | 8 | 5 |
 
 ### Etapa 6
 
 | Item | Lucas Sales Ribeiro | Evellyn de Sousa Rocha | João Paulo da Silva Pereira |
 | --- | :---: | :---: | :---: |
 | **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
-| Atas e apresentações | | | |
+| Atas e apresentações |  |  | 0 |
 | Cronograma | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#cronograma) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#5-cronograma) | [1](./planejamento/cronograma/cronograma_planejado.md) |
 | Relato dos Resultados da Avaliação do Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md#relato-dos-resultados-comunicacao-entre-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/resultados_papel_eve.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/resultados_prototipo_papel_joao.md) |
-| Planejamento da Avaliação do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#objetivos-da-avaliacao-do-prototipo-de-alta-fidelidade-comunicacao-entre-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#planejamento-do-teste-de-usabilidade) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/planejamento_teste_usabilidade_joao_paulo.md) |
-| Planejamento do Relato dos Resultados da Avaliação do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md#planejamento-do-relato-dos-resultados-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/planejamento_relato_resultados_teste_usabilidade_joao_paulo.md) |
-| Verificação do grupo (inclui planejamento da verificação) | 0 | | [1](./inspecoes/lista-verificacao-etapa6.md) |
-| Verificação do grupo + 1 | 0 | | |
-| **Total de documentos criados:** | 3 | 3 | 4 |
+| Planejamento da Avaliação do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#objetivos-da-avaliacao-do-prototipo-de-alta-fidelidade-comunicacao-entre-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#planejamento-do-teste-de-usabilidade) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/planejamento_teste_usabilidade_joao_paulo.md) [2](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md) |
+| Planejamento do Relato dos Resultados da Avaliação do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md#planejamento-do-relato-dos-resultados-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/planejamento_relato_resultados_teste_usabilidade_joao_paulo.md) [2](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md) |
+| Verificação do grupo (inclui planejamento da verificação) | 0 |  | [1](./inspecoes/lista-verificacao-etapa6.md) |
+| Verificação do grupo + 1 | 0 |  | 0 |
+| **Total de documentos criados:** | 3 | 3 | 6 |
 | **Total de documentos revisados:** | 0 | 1 | 2 |
 
 ### Etapa 7
@@ -241,43 +325,43 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 | Item | Lucas Sales | Evellyn Rocha | João Paulo |
 | --- | :---: | :---: | :---: |
 | **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
-| Atas e apresentações | 0 | | [1](./atas/reunioes.md) |
+| Atas e apresentações | 0 |  | [1](./atas/reunioes.md) |
 | Cronograma | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#5-cronograma) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#5-cronograma) | [1](./planejamento/cronograma/cronograma_planejado.md) |
-| Planejamento do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#objetivos-da-avaliacao-do-prototipo-de-alta-fidelidade-comunicacao-entre-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md) | |
-| Planejamento do relato dos Resultados do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md#planejamento-do-relato-dos-resultados-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md) | |
+| Planejamento do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#objetivos-da-avaliacao-do-prototipo-de-alta-fidelidade-comunicacao-entre-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/img/tela1_calendario.png) [2](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/img/tela2_nova_reuniao.png) [3](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/img/tela3_resumo.png) [4](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/img/tela4_status.png) |
+| Planejamento do relato dos Resultados do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md#planejamento-do-relato-dos-resultados-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/planejamento_relato_resultados_teste_usabilidade_joao_paulo.md) [2](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md) |
 | Relato dos Resultados do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/lucas_sales/relato_resultados.md) | [1](./design_avaliacao_desenvolvimento/nivel_3/Relato_resultados_Evellyn.md) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/relato_alta_fidelidade_joao_paulo.md) |
-| Verificação do grupo (inclui planejamento da verificação) | 0 | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_7/verificacao_etapa_7.md) | |
-| Verificação do grupo + 1 | 0 | | |
-| **Total de documentos criados:** | 4 | 5 | 3 |
-| **Total de documentos revisados:** | 0 | | 3 |
+| Verificação do grupo (inclui planejamento da verificação) | 0 | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_7/verificacao_etapa_7.md) | 0 |
+| Verificação do grupo + 1 | 0 |  | 0 |
+| **Total de documentos criados:** | 4 | 5 | 9 |
+| **Total de documentos revisados:** | 0 |  | 3 |
 
 ### Etapa 8
 
-| Item                                               |                                                Lucas Sales                                                |                          Evellyn Rocha                           |                                                       João Paulo                                                        |
+| Item | Lucas Sales | Evellyn Rocha | João Paulo |
 | -------------------------------------------------- | :-------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------: |
-| **Funcionalidade**                                 |                      Mensagem de voz, com transcrição e opção de visualização única                       | Aproveitamento de Estudos e Dispensa de Componentes Curriculares |                                    Agendamento de reunião com o coordenador do curso                                    |
-| V&V - Cenários                                     |    [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaCenários.pdf)    |                                                                  |                                [1](./analise_de_requisitos/cenarios.md)                                |
-| V&V - Personas                                     |    [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaPersonas.pdf)    |                                                                  |                                [1](./analise_de_requisitos/personas.md)                                |
-| V&V - Guia de Estilo                               |                                                     0                                                     |                                                                  |                              [1](./analise_de_requisitos/guia_estilo.md)                               |
-| V&V - Metas de Usabilidade                         |                                                     0                                                     |                                                                  |                           [1](./analise_de_requisitos/metas_usabilidade.md)                            |
-| V&V - Elenco de Personas                           | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaElencoPersonas.pdf) |                                                                  |                                              Realizado (gravado em vídeo)                                               |
-| V&V - HTA                                          |      [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaHTA.pdf)       |                                                                  |                   [1](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/hta.md)                    |
-| V&V - GOMS                                         |      [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaCTT.pdf)       |                                                                  |                   [1](./analise_de_requisitos/analise_de_tarefas/Joao_Paulo/ctt.md)                    |
-| V&V - Plan. Av. Análise de Tarefas                 |                                                     0                                                     |                                                                  |                          [1](./planejamento/planejamento_avaliacao_decide.md)                          |
-| V&V - Plan. Exec. Av. Análise de Tarefas           |                                                     0                                                     |                                                                  |                         [1](./planejamento/planejamento_relato_resultados.md)                          |
-| V&V - Storyboard                                   |                                                     0                                                     |                                                                  |        [1](./design_avaliacao_desenvolvimento/nivel_1/storyboard/Joao_Paulo/storyboardjoao.png)        |
-| V&V - Plan. Av. Storyboard                         |                                                     0                                                     |                                                                  |                  [1](./planejamento/storyboard/planejamento_avaliacao_storyboard.md)                   |
-| V&V - Plan. Exec. Av. Storyboard                   |                                                     0                                                     |                                                                  |              [1](./planejamento/storyboard/planejamento_relato_resultados_storyboard.md)               |
-| V&V - Exec. Av. Storyboard                         |                                                     0                                                     |                                                                  |       [1](./design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultados_storyboard.md)       |
-| V&V - Plan. Av. Protótipo de Papel                 |                                                     0                                                     |                                                                  |    [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md)     |
-| V&V - Plan. Relato do Protótipo de Papel           |                                                     0                                                     |                                                                  | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_relato_prototipo_papel.md) |
-| V&V - Exec. Av. Protótipo de Papel                 |                                                     0                                                     |                                                                  |     [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md)      |
-| V&V - Plan. Av. Protótipo de Alta Fidelidade       |                                                     0                                                     |                                                                  |           [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md)            |
-| V&V - Plan. Relato do Protótipo de Alta Fidelidade |                                                     0                                                     |                                                                  |  [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md)   |
-| V&V - Exec. Av. do Protótipo de Alta Fidelidade    |                                                     0                                                     |                                                                  |    [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/relato_alta_fidelidade_joao_paulo.md)     |
-| Verificação do grupo + 1                           |                                                     0                                                     |                                                                  |                                                                                                                         |
-| **Total de documentos criados:**                   |                                                     5                                                     |                                                                  |                                                                                                                         |
-| **Total de documentos revisados:**                 |                                                     0                                                     |                                                                  |                                                                                                                         |
+| **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
+| V&V - Cenários | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaCenários.pdf) |  | 0 |
+| V&V - Personas | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaPersonas.pdf) |  | 0 |
+| V&V - Guia de Estilo | 0 |  | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_3/verificacao_etapa_3.md) |
+| V&V - Metas de Usabilidade | 0 |  | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_3/verificacao_etapa_3.md) |
+| V&V - Elenco de Personas | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaElencoPersonas.pdf) |  | 0 |
+| V&V - HTA | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaHTA.pdf) |  | 0 |
+| V&V - GOMS | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_2/01LucasSalesVerifacaçãoListaCTT.pdf) |  | 0 |
+| V&V - Plan. Av. Análise de Tarefas | 0 |  | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_4/verificacao_etapa_4.md) |
+| V&V - Plan. Exec. Av. Análise de Tarefas | 0 |  | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_4/verificacao_etapa_4.md) |
+| V&V - Storyboard | 0 |  | 0 |
+| V&V - Plan. Av. Storyboard | 0 |  | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_4/verificacao_etapa_4.md) |
+| V&V - Plan. Exec. Av. Storyboard | 0 |  | [1](./inspecoes/listas_de_verificacao/verificacao_etapa_4/verificacao_etapa_4.md) |
+| V&V - Exec. Av. Storyboard | 0 |  | 0 |
+| V&V - Plan. Av. Protótipo de Papel | 0 |  | 0 |
+| V&V - Plan. Relato do Protótipo de Papel | 0 |  | 0 |
+| V&V - Exec. Av. Protótipo de Papel | 0 |  | [1](./inspecoes/lista-verificacao-etapa6.md) |
+| V&V - Plan. Av. Protótipo de Alta Fidelidade | 0 |  | [1](./inspecoes/lista-verificacao-etapa6.md) |
+| V&V - Plan. Relato do Protótipo de Alta Fidelidade | 0 |  | [1](./inspecoes/lista-verificacao-etapa6.md) |
+| V&V - Exec. Av. do Protótipo de Alta Fidelidade | 0 |  | 0 |
+| Verificação do grupo + 1 | 0 |  | 0 |
+| **Total de documentos criados:** | 5 |  | 9 |
+| **Total de documentos revisados:** | 0 |  | 0 |
 
 
 
@@ -287,6 +371,20 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 
 ##  Uma tabela sintetizando quais ferramentas e onde elas foram utilizadas em cada etapa do projeto.
 
+| Ferramenta                                    | Para que foi usada                                        |   Etapas    | Onde está                                                                                                                |
+| --------------------------------------------- | --------------------------------------------------------- | :---------: | ------------------------------------------------------------------------------------------------------------------------ |
+| GitHub                                        | Repositório e controle de versão dos documentos           |    1 a 8    | [Ferramentas](./planejamento/ferramentas.md)                                                                             |
+| GitHub Pages                                  | Publicação do site do projeto                             |    1 a 8    | [Ferramentas](./planejamento/ferramentas.md)                                                                             |
+| MkDocs                                        | Geração do site a partir dos arquivos Markdown            |    1 a 8    | [Ferramentas](./planejamento/ferramentas.md)                                                                             |
+| VS Code                                       | Edição local dos arquivos Markdown e do CSS               |    1 a 8    | [Ferramentas](./planejamento/ferramentas.md)                                                                             |
+| WhatsApp                                      | Comunicação e decisões rápidas do grupo                   |    1 a 8    | [Ferramentas](./planejamento/ferramentas.md)                                                                             |
+| Microsoft Teams                               | Reuniões do grupo e site avaliado no projeto              |    1 a 8    | [Site escolhido](./planejamento/site_escolhido.md), [Atas](./atas/reunioes.md)                                           |
+| YouTube                                       | Gravações das sessões, verificações e apresentações       |    1 a 8    | [Ferramentas](./planejamento/ferramentas.md)                                                                             |
+| When2meet                                     | Encontrar horários comuns para as reuniões                |      1      | [Ferramentas](./planejamento/ferramentas.md)                                                                             |
+| Google Docs                                   | Redação colaborativa de relatórios e listas               |    1 a 4    | [Ferramentas](./planejamento/ferramentas.md)                                                                             |
+| Google Forms                                  | Questionários e checklists digitais                       |    2 e 4    | [Ferramentas](./planejamento/ferramentas.md)                                                                             |
+| Figma                                         | Guia de estilo, wireframes e protótipo de alta fidelidade | 3, 4, 6 e 7 | [Planejamento do teste de usabilidade](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md)     |
+| Protótipo de papel (papel, caneta e recortes) | Teste de baixa fidelidade com usuários                    |      5      | [Relato do protótipo de papel](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md) |
 
 ##  Uma tabela sintetizando os vídeos das apresentações de cada etapa com o(s) nome(s) do(s) participantes(s) do grupo que ticiparam das gravações).
 
@@ -334,11 +432,22 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 
 ## Uma tabela sintetizando as ferramentas de IA Generativa apresentando as vantagens e desvantagens (as facilidades e dificuldades encontradas) no uso da ferramenta.
 
+Esta tabela vem das seções de "Uso de IA generativa" e dos agradecimentos que já constam nas páginas da wiki. Cada integrante deve conferir e completar as vantagens e desvantagens com o que viveu na prática.
 
+<p align="center"><b>Tabela:</b> Ferramentas de IA generativa usadas no projeto, vantagens e desvantagens</p>
 
+| Ferramenta | Vantagens (facilidades) | Desvantagens (dificuldades e cuidados) |
+| --- | --- | --- |
+| Claude | Organiza texto e tabelas em Markdown rapidamente e ajuda a manter o padrão entre as páginas | A tabela feita a partir da literatura precisa ser conferida com as fontes; o conteúdo e as decisões continuam sendo do grupo, conforme a política de uso de IA da disciplina |
+| ChatGPT | Ajuda na estrutura hierárquica da HTA e deixa o texto pronto para publicar no GitHub Pages | A análise, as decisões de modelagem e a validação do conteúdo ficam com os autores, que precisam revisar o que a ferramenta gera |
+| Gemini (e Gemini Notebook) | Dá um ponto de partida para os perfis e organiza tempos e transcrições do teste-piloto | As hipóteses dos perfis só valem depois de validadas, e o grupo as validou com entrevistas com usuários reais |
+| IA generativa (ferramenta não nomeada) | Agiliza a formatação e o cálculo das razões de contraste | As decisões de projeto precisam ser revisadas e validadas pelos integrantes, que respondem pelo conteúdo (diretrizes da SBC) |
+
+<p align="center"><em>Fonte: Autores (2026), com base nas seções de uso de IA das páginas da wiki.</em></p>
 
 ## Histórico de versão
-| Versão | Data       | Descrição          | Autor(es)   | Revisor(es) |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | ------ | ---------- | ------------------ | ----------- | ----------- |
-| `1.0`  | 30/11/2026 | Criação da página. | Lucas Sales |     Evellyn Rocha        |
-| `2.0`  | 30/11/2026 | adição de tabelas  | Evellyn Rocha | 
+| `1.0` | 30/11/2026 | Criação da página. | Lucas Sales | Evellyn Rocha |
+| `2.0` | 30/11/2026 | adição de tabelas | Evellyn Rocha |
+| `2.1` | 01/12/2026 | Preenchimento das seções de planejamento, execução, resultados, ferramentas, IA generativa e dos artefatos de João Paulo | João Paulo | A definir |
