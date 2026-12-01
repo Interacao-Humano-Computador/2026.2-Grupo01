@@ -223,19 +223,19 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 
 ### Etapa 6
 
-| Item | Lucas Sales | Evellyn Rocha | João Paulo |
+| Item | Lucas Sales Ribeiro | Evellyn de Sousa Rocha | João Paulo da Silva Pereira |
 | --- | :---: | :---: | :---: |
 | **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
-| Cronograma | | [1](./planejamento/cronograma/cronograma_planejado.md) | |
-| Execução da Avaliação do Storyboard | [1](./design_avaliacao_desenvolvimento/nivel_1/storyboard/relato_resultados_storyboard.md#32-storyboard-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultado_story_eve.md) | |
-| Avaliação da Análise de Tarefas | [1](./design_avaliacao_desenvolvimento/nivel_1/analise_tarefas/relato_resultados_analise_tarefas.md#relato-dos-resultados-comunicacao-com-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_1/Evellyn_Rocha/relato_resultadohta_eve.md) | |
-| Planejamento da Avaliação do Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/planeja_prototipopapel_eve.md) | |
-| Planejamento do Relato do Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_relato_prototipo_papel.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_relato_prototipo_papel.md#planejamento-do-relato-dos-resultado-evellyn) | |
-| Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/planejamento_prototipo_papel.md#criacao-do-prototipo-de-papel) | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/resultados_papel_eve.md) | |
+| Atas e apresentações | | | |
+| Cronograma | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#cronograma) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#5-cronograma) | [1](./planejamento/cronograma/cronograma_planejado.md) |
+| Relato dos Resultados da Avaliação do Protótipo de Papel | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/resultados_prototipo_papel.md#relato-dos-resultados-comunicacao-entre-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_2/Evellyn_Rocha/resultados_papel_eve.md) | [1](./design_avaliacao_desenvolvimento/nivel_2/prototipo_papel/Joao_Paulo/resultados_prototipo_papel_joao.md) |
+| Planejamento da Avaliação do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#objetivos-da-avaliacao-do-prototipo-de-alta-fidelidade-comunicacao-entre-usuarios) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_teste_usabilidade.md#planejamento-do-teste-de-usabilidade) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/planejamento_teste_usabilidade_joao_paulo.md) |
+| Planejamento do Relato dos Resultados da Avaliação do Protótipo de Alta Fidelidade | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md#planejamento-do-relato-dos-resultados-comunicacao-com-usuarios-lucas-sales) | [1](./design_avaliacao_desenvolvimento/nivel_3/planejamento_relato_resultados_teste_usabilidade.md) | [1](./design_avaliacao_desenvolvimento/nivel_3/Joao_Paulo/planejamento_relato_resultados_teste_usabilidade_joao_paulo.md) |
 | Verificação do grupo (inclui planejamento da verificação) | 0 | | [1](./inspecoes/lista-verificacao-etapa6.md) |
 | Verificação do grupo + 1 | 0 | | |
-| **Total de documentos criados:** | 5 | 6 | 1 |
-| **Total de documentos revisados:** | 0 | | 2 |
+| **Total de documentos criados:** | 3 | 3 | 4 |
+| **Total de documentos revisados:** | 0 | 1 | 2 |
+
 ### Etapa 7
 
 | Item | Lucas Sales | Evellyn Rocha | João Paulo |
