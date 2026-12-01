@@ -236,7 +236,7 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 | Item | Lucas Sales | Evellyn Rocha | João Paulo |
 | --- | :---: | :---: | :---: |
 | **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
-| Sites avaliados | [1](./planejamento/sites_avaliados.md#21-camara-municipal-de-serra-da-saudade-mg) | [1](./planejamento/sites_avaliados.md#23-sedes-df-secretaria-de-desenvolvimento-social) | [1](./planejamento/sites_avaliados.md) [2](./planejamento/planejamentos/planejamento_portal_de_servicos_do_governo_federal.pdf) [3](./planejamento/avaliacoes/avaliacao_portal_de_servicos_do_governo_federal.pdf) |
+| Sites avaliados | [1](./planejamento/sites_avaliados.md#21-camara-municipal-de-serra-da-saudade-mg) | [1](./planejamento/sites_avaliados.md#23-sedes-df-secretaria-de-desenvolvimento-social) | [1](./planejamento/sites_avaliados.md)  |
 | Processo de design | [1](./planejamento/processo_de_design.md) | [1](./planejamento/processo_de_design.md) | [1](./planejamento/processo_de_design.md) |
 | **Total de documentos criados:** | 2 | 2 | 4 |
 | **Total de documentos revisados:** | 0 |  | 2 |
