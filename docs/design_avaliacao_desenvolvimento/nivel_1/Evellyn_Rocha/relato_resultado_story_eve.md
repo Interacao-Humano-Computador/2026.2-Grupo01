@@ -44,7 +44,7 @@ A concepção e elaboração do Storyboard pautou-se nos princípios de design c
 
 ## 3. Apresentação do Storyboard — Evellyn
 
-![Storyboard - Evellyn](storyboardevellyn.jpg)
+![Storyboard - Evellyn](../storyboard/storyboardevellyn.jpg)
 
 *<p align="center"><b>Figura 1:</b> Storyboard do fluxo de solicitação de aproveitamento de estudos e dispensa de componentes no MS Teams. Autora: Evellyn de Sousa Rocha (2026).</p>*
 

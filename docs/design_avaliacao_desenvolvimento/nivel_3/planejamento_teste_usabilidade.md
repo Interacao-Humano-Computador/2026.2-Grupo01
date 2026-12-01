@@ -1,10 +1,10 @@
 ## Tabela de contribuição
 | Data       | Contribuição                                                                                 | Autor(es)   | Revisor(es) |
 | ---------- | -------------------------------------------------------------------------------------------- | ----------- | ----------- |
-| 31/10/2026 | Criação da página                                                                            | Lucas Sales | A definir   |
-| 03/11/2026 | Adição do planejamento do teste de usabilidade para o objetivo de comunicação entre usuários | Lucas Sales | A definir   |
-| 03/11/2026 | Adição do planejamento do teste de usabilidade da funcionalidade de agendamento de reunião com o coordenador do curso | João Paulo da Silva Pereira | A definir   |
-
+| 31/10/2026 | Criação da página                                                                            | Lucas Sales | Evellyn Rocha   |
+| 03/11/2026 | Adição do planejamento do teste de usabilidade para o objetivo de comunicação entre usuários | Lucas Sales | Evellyn Rocha   |
+| 03/11/2026 | Adição do planejamento do teste de usabilidade da funcionalidade de agendamento de reunião com o coordenador do curso | João Paulo da Silva Pereira | Evellyn Rocha   |
+| 02/11/2026 | Adição do planejamento do teste de usabilidade da funcionalidade de aproveitamento de matérias | João Paulo da Silva Pereira | A definir  |
 
 ## Planejamento da avaliação do protótipo de alta fidelidade - Comunicação entre usuários
 
@@ -474,3 +474,4 @@ O documento utiliza IA generativa nos seguintes pontos:
 | `1.0`  | 31/10/2026 | Criação da página.                                                                           | Lucas Sales |             |
 | `1.1`  | 03/11/2026 | Adição do planejamento do teste de usabilidade para o objetivo de comunicação entre usuários | Lucas Sales |             |
 | `1.2`  | 03/11/2026 | Adição do planejamento do teste de usabilidade do agendamento de reunião com o coordenador   | João Paulo  |             |
+| `1.3`  | 03/11/2026 | Adição planejamneto funcionalidade aproveitamento de matérias   | Evellyn rocha |             |

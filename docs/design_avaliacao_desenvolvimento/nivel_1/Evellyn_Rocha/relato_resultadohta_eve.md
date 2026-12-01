@@ -138,7 +138,12 @@ A **Tabela 6** registra a transcrição do diálogo entre **Evellyn** e **João 
 
 Abaixo é apresentada a decomposição gráfica do objetivo 0. Aproveitar estudos e obter dispensa de componentes curriculares no MS Teams, seguindo a notação estruturada em que as **operações atômicas** representam a camada indivisível da ação (Barbosa e Silva, 2010, p. 193):
 
-**Figura 1 – Diagrama HTA do processo de aproveitamento de estudos e dispensa de componentes curriculares** ![Figura 1 – Diagrama HTA do processo de aproveitamento de estudos e dispensa de componentes curriculares](diagrama_hta.png) *Fonte: Elaborado pela autora (2026).*
+**Figura 1 – Diagrama HTA do processo de aproveitamento de estudos e dispensa de componentes curriculares**
+
+![Figura 1 – Diagrama HTA do processo de aproveitamento de estudos e dispensa de componentes curriculares](./hta_evellyn.png)
+
+*Fonte: Elaborado pela autora (2026).*
+
 ---
 
 ## 5. Tabela de Análise de Tarefas e Operações (Barbosa e Silva, 2010, p. 194)

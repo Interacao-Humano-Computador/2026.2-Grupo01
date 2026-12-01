@@ -5,9 +5,10 @@
 | Data       | Contribuição                                                                                                                       | Autor(es)   | Revisor(es) |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----------- | ----------- |
 | 05/10/2026 | Criação da página.                                                                                                                 | Lucas Sales |             |
-| 05/10/2026 | Adição de introdução, seção de características gerais, reunião e videoconferencia e chat e mensagens.                              | Lucas Sales |             |
-| 06/10/2026 | Adição do contexto de uso, das características físicas e lógicas restantes e do quadro de implicações para o redesenho            | João Paulo  |             |
+| 05/10/2026 | Adição de introdução, seção de características gerais, reunião e videoconferencia e chat e mensagens.                              | Lucas Sales |  Evellyn rocha              |
+| 06/10/2026 | Adição do contexto de uso, das características físicas e lógicas restantes e do quadro de implicações para o redesenho            | João Paulo  |   Evellyn rocha            |
 
+| 06/10/2026 | Adição caracteristicas de redesenho      | Evellyn rocha  |             |
 ## 1. Introdução
 
 Os sistemas computacionais são desenvolvidos para apoiar a realização de atividades e objetivos dos usuários, oferecendo recursos que permitem executar tarefas, acessar informações e interagir com diferentes funcionalidades. Para isso, esses sistemas envolvem não apenas aspectos técnicos, mas também elementos relacionados à forma como os usuários compreendem, utilizam e interagem com suas interfaces.
@@ -119,5 +120,6 @@ A Tabela 2 relaciona as características levantadas às decisões do redesenho, 
 
 | Versão | Data       | Descrição                                                                                              | Autor(es)   | Revisor(es) |
 | ------ | ---------- | ------------------------------------------------------------------------------------------------------ | ----------- | ----------- |
-| `1.0`  | 05/10/2026 | Criação da página, introdução, videoconferências e chat.                                               | Lucas Sales |             |
-| `2.0`  | 06/10/2026 | Contexto de uso, características físicas e lógicas restantes e implicações para o redesenho.           | João Paulo  |             |
+| `1.0`  | 05/10/2026 | Criação da página, introdução, videoconferências e chat.                                               | Lucas Sales |  Evellyn Rocha            |
+| `2.0`  | 06/10/2026 | Contexto de uso, características físicas e lógicas restantes e implicações para o redesenho.           | João Paulo  |  Evellyn Rocha           |
+| `3.0`  | 06/10/2026 | atualização conteúdo e implicações de redesenho.  | Evellyn Rocha  |             |
