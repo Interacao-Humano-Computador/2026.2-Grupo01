@@ -140,7 +140,7 @@ Abaixo é apresentada a decomposição gráfica do objetivo 0. Aproveitar estudo
 
 **Figura 1 – Diagrama HTA do processo de aproveitamento de estudos e dispensa de componentes curriculares**
 
-![Figura 1 – Diagrama HTA do processo de aproveitamento de estudos e dispensa de componentes curriculares](./hta_evellyn.png)
+![Figura 1 – Diagrama HTA do processo de aproveitamento de estudos e dispensa de componentes curriculares](../../../assets/hta_evellyn.png)
 
 *Fonte: Elaborado pela autora (2026).*
 
