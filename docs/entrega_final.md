@@ -1,8 +1,9 @@
 ## Tabela de contribuição
 | Data       | Contribuição                                                                                                  | Autor(es)   | Revisor(es) |
 | ---------- | ------------------------------------------------------------------------------------------------------------- | ----------- | ----------- |
-| 30/11/2026 | Criação da página                                                                                             | Lucas Sales | A definir   |
+| 30/11/2026 | Criação da página                                                                                             | Lucas Sales | Evellyn Rocha  |
 | 30/11/2026 | Seções: Site selecionado, ciclo de vida, tabela de artefatos e atividades, tabela de avaliações e entrevistas | Lucas Sales | A definir   |
+| 30/11/2026 | Adição de artefatos como hiperlink | Evellyn Rocha | A definir   |
 
 ## Site selecionado para o projeto (justificativa: o motivo da escolha e os aspectos selecionados para trabalhar no projeto);
 
@@ -150,13 +151,14 @@ Cada integrante detalha os resultados da sua funcionalidade no seu relato indivi
 
 ### Etapa 1
 
-| Item                               |                                    Lucas Sales                                     |                          Evellyn Rocha                           |                    João Paulo                     |
-| ---------------------------------- | :--------------------------------------------------------------------------------: | :--------------------------------------------------------------: | :-----------------------------------------------: |
-| **Funcionalidade**                 |           Mensagem de voz, com transcrição e opção de visualização única           | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
-| Sites avaliados                    | [1](./planejamento/sites_avaliados.md/#21-camara-municipal-de-serra-da-saudade-mg) |                                                                  |      [1](./planejamento/sites_avaliados.md)       |
-| Processo de design                 |                     [1](./planejamento/processo_de_design.md)                      |                                                                  |     [1](./planejamento/processo_de_design.md)     |
-| **Total de documentos criados:**   |                                         2                                          |                                                                  |                         2                         |
-| **Total de documentos revisados:** |                                         0                                          |                                                                  |                         1                         |
+| Item | Lucas Sales | Evellyn Rocha | João Paulo |
+| --- | :---: | :---: | :---: |
+| **Funcionalidade** | Mensagem de voz, com transcrição e opção de visualização única | Aproveitamento de Estudos e Dispensa de Componentes Curriculares | Agendamento de reunião com o coordenador do curso |
+| Sites avaliados | [1](./planejamento/sites_avaliados.md#21-camara-municipal-de-serra-da-saudade-mg) | [1](./planejamento/sites_avaliados.md#23-sedes-df-secretaria-de-desenvolvimento-social) | [1](./planejamento/sites_avaliados.md) |
+| Processo de design | [1](./planejamento/processo_de_design.md) | [1](./planejamento/processo_de_design.md) | [1](./planejamento/processo_de_design.md) |
+| **Total de documentos criados:** | 2 | 2 | 2 |
+| **Total de documentos revisados:** | 0 | | 1 |
+
 
 ### Etapa 2
 

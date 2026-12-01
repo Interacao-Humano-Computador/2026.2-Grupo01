@@ -84,4 +84,4 @@ Link para visualização completa da avaliação: [Avaliação Portal de Serviç
 | ------ | ---------- | ----------------------- | ---------------- | ---------------- |
 | `1.0`  | 05/09/2026 | Criação da página.      | Lucas Sales      | João Paulo       |
 | `2.0`  | 17/09/2026 | Padronização da página. | João Paulo       | Luccas Rodrigues |
-| `2.1`  | 19/09/2026 | Padronização dos PDFs.  | Luccas Rodrigues |                  |
+| `2.1`  | 19/09/2026 | Padronização dos PDFs.  | Evellyn Rocha | Luccas Rodrigues   |
